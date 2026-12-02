@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月2日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月2日（水）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>今日は、11月30日にAnthropicから暗号の研究発表、12月1日にAWSとの発表とApple Watch対応がありました。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-02/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① 暗号の理論攻撃（ニュース）</h3>
+    <p>11月30日、アンソロピックが発表しました。研究用のClaudeが、量子コンピューターに強い暗号の数学に対する、新しい理論的な攻撃方法を見つけました。でも今使われている暗号を壊せるわけではありません。攻撃にかかる計算は想像を超える量で、専門家の集まりも実害はないと確認しました。</p>
+    <h3>② 自社DCでClaude（ニュース）</h3>
+    <p>12月1日、AWSの発表会で発表されました。企業の自社のデータセンターで、初めてClaudeが動くようになります。AWSの設備をお客さんの建物に置き、新しいハードでデータを守るので、AWSにもアンソロピックにも中身は見えません。銀行や病院など、規制の厳しい組織が狙いです。</p>
+    <h3>③ 時計でClaude会話（Claude / Desktopの使い方）</h3>
+    <p>12月1日、Apple WatchでClaudeが使えるようになりました。腕時計から声で話しかけられます。無料を含むすべてのプランで使えます。スマホを取り出さずに、さっと聞きたいときに便利です。</p>
+    <h3>④ REVIEW.mdで指示（Claude Codeの使い方）</h3>
+    <p>11月30日、Claude Codeが変わりました。コードレビュー（/code-review）が、REVIEW.mdというファイルの基準に従うようになりました。リポジトリーの一番上にこのファイルを置くだけで、チーム全員で同じ基準のレビューが受けられます。</p>
+  </div>
+
+  <div class="card">
+    <h2>① 暗号の理論攻撃</h2>
+    <p>対象：Claude（研究用モデル）／Anthropic</p>
+    <ul>
+      <li>2026年11月30日、Anthropicが格子暗号（こうしあんごう）に関する理論論文4本を公開しました。アメリカの標準化機関NISTが決めた量子時代の暗号、ML-KEM（鍵の交換）とML-DSA（デジタル署名）の土台になっている数学に対する、量子コンピューターを使った新しい攻撃方法です。</li>
+      <li>結果は社内の研究用Claudeモデルが発見し、証明はAIモデルが書き、機械（Lean 4）で正しいことが確かめられています。</li>
+      <li>ただし実害はありません。攻撃にかかる計算は、最も小さい設定でも2の1000乗回以上の量子演算が必要で、暗号の安全性の目標（2の128乗）をはるかに上回ります。Anthropic自身も「今のセキュリティに現実的な影響はない」としています。独立した暗号の専門家集団（CIRG、21人）も同じ結論で、ML-KEMとML-DSAは引き続き最も強い暗号のひとつだとしています。</li>
+      <li>注意点：週末に広がった「RSAが破られた」といううわさは誤りです。今回の話は格子暗号の理論の話で、RSAには関係ありません。</li>
+    </ul>
+    <p>出典（一次・Anthropicの公開リポジトリ）：<a href="https://github.com/anthropics/formal-math">github.com/anthropics/formal-math</a><br>
+    出典（二次・CIRGとCloudflareの評価まとめ）：<a href="https://www.technology.org/2026/12/01/anthropic-lattice-papers-quantum-algorithm-ml-kem-ml-dsa-cirg-cloudflare/">technology.org の記事</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-02/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 自社DCでClaude</h2>
+    <p>対象：Claude / AWS（企業向け）</p>
+    <ul>
+      <li>2026年12月1日、AWSの発表会「re:Invent」で、AWSとAnthropicが発表しました。企業の自社のデータセンターで、初めてClaudeが動くようになります。これまでClaudeはクラウドの中だけで動いていました。</li>
+      <li>仕組み：AWSのAI Factoriesという、AWSが管理するAI用の設備一式（自社チップTrainiumやNVIDIAのGPU、ネットワーク、ストレージなど）をお客さんの建物の中に置き、その上でAmazon BedrockがClaudeを提供します。お客さんが用意するのは場所と電源だけです。</li>
+      <li>新しいハード「Nitro v7」が仕事を分離するので、企業のプロンプト・出力・アップロードしたファイルは、AWSにもアンソロピックにも見えません。学習や競合製品の開発にも使われない、としています。</li>
+      <li>あわせて「Claude Managed Agents for Amazon Bedrock」も発表されました。複数ステップの仕事をこなすClaudeのエージェントを、自社のAWS環境の中で動かせます。</li>
+      <li>注意点：値段や、最初に導入する企業の名前はまだ発表されていません。狙いは銀行・病院・政府機関など、データを外に出せない規制の厳しい組織です。</li>
+    </ul>
+    <p>出典（二次・TechCrunch報道をもとにした記事）：<a href="https://cryptobriefing.com/aws-anthropic-claude-on-premises/">cryptobriefing.com の記事</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-02/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ 時計でClaude会話</h2>
+    <p>対象：Claude（全プラン）</p>
+    <ul>
+      <li>2026年12月1日のリリースノートで追加されました。Apple Watchから、Claudeと音声で会話できるようになりました。</li>
+      <li>無料を含むすべてのプラン（Free、Pro、Max、Ultra、Team、Enterprise）で使えます。Enterpriseプランでは既定でオフの場合があり、一部の組織では使えません。</li>
+      <li>使い方：手元の時計でClaudeを呼び、話しかけるだけです。スマホを取り出さずに、買い物中や散歩中にもさっと相談できます。長い作業はスマホやパソコンで続けてください。</li>
+    </ul>
+    <p>出典（公式リリースノート）：<a href="https://support.claude.com/en/articles/12138966-release-notes">support.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-02/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ REVIEW.mdで指示</h2>
+    <p>対象：Claude Code（2026年11月30日のchangelog）</p>
+    <ul>
+      <li>ローカルでのコードレビュー（/code-review）が、リポジトリーの既定ブランチにあるルートのREVIEW.mdに従うようになりました。</li>
+      <li>やり方：リポジトリーの一番上にREVIEW.mdを置き、レビューで気にしてほしい観点や基準を書くだけです。/code-reviewを頼むと、その基準でレビューしてくれます。</li>
+      <li>チーム全員で同じ基準のレビューが受けられ、基準を変えたければファイルを直すだけです。毎回同じ言い方で頼む必要がなくなります。</li>
+    </ul>
+    <p>出典（公式changelog）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-02/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> 暗号の理論攻撃！／十一月三十日、アンソロピックが発表しました。研究用のモデルが、暗号の理論攻撃を見つけました。／狙いは、量子時代の暗号の数学です。でも今の暗号を、壊せるわけではありません。攻撃にかかる計算は、想像を超える量です。鍵の大きさが、現実ばなれしています。／専門家の集まりも、実害はないと確認しました。論文は四本、証明も機械で確かめ済みです。発見したのも、証明を書いたのも、AIです。今の暗号は、これからも使えます。／次は、自社データセンターの話です。</p>
+    <p><strong>②</strong> 自社DCでClaude！／十二月一日、AWSの発表会で発表されました。企業の自社データセンターで、Claudeが動くようになります。これまで、企業の建物では使えませんでした。／AWSの設備を、お客さんの建物に置きます。新しいハードが、データを見られないよう守ります。AWSにもアンソロピックにも、見せません。／銀行や病院など、規制の厳しい組織が狙いです。複雑な仕事をこなすエージェントも、自社で動かせます。値段や最初の導入先は、まだ発表されていません。／次は、腕時計の話です。</p>
+    <p><strong>③</strong> 時計でClaude会話！／十二月一日、Apple WatchでClaudeが使えるようになりました。腕時計から、声で話しかけられます。／無料を含む、すべてのプランで使えます。スマホを取り出さずに、さっと聞けます。買い物中や散歩中にも、すぐ相談できます。手がふさがっていても、声だけで聞けます。／会社のプランでは、既定でオフの場合があります。話しかけるだけで、答えが返ってきます。時計は、話しかけるだけの相棒です。長い作業は、スマホやパソコンでどうぞ。／最後は、コードのレビューです。</p>
+    <p><strong>④</strong> レビュー基準を共有！／十一月三十日、クロードコードが変わりました。コードレビューが、レビューエムディーの基準に従います。／やり方は、簡単です。リポジトリーの一番上に、レビューエムディーを置くだけです。レビューの観点や、直してほしい基準を書きます。ファイルには、気にしてほしい点を書きます。／チーム全員で、同じ基準のレビューが受けられます。基準を変えたければ、ファイルを直すだけです。コードレビューと頼むだけです。毎回同じ言い方で、頼まなくてよくなります。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
