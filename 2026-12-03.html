@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月3日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月3日（木）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>今日は、11月30日にチーム向けプロジェクトの新しい仕組み、12月2日にBedrockでエージェントを動かす仕組みの発表がありました。使い方では、ふりかえりに使った時間が出るようになり、Claude Codeのモデル切り替えが速くなりました。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-03/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① プロジェクト始動（ニュース）</h3>
+    <p>11月30日、チームと企業向けに、プロジェクトの新しい仕組みがベータで始まりました。関連する仕事をまとめて渡すと、Claudeが仕事を分けて、別々の流れで同時に進めます。パソコンを閉じても、クラウドの上で続きます。チームでは12月9日から自動で入ります。</p>
+    <h3>② 代理店が公開に（ニュース）</h3>
+    <p>12月2日、Amazon Bedrockで「Claude Managed Agents」が使えるようになりました。お客さんのAWSの中で、長く続く仕事をエージェントが自分で進めます。段取りや途中の管理はAWSが用意するので、作る人は仕事の中身だけを考えればよくなります。</p>
+    <h3>③ 使った時間が見える（Claude / Desktopの使い方）</h3>
+    <p>12月1日、月次ふりかえりに、Claudeと過ごした時間の目安が出るようになりました。見る場所は設定の「ふりかえり」で、11月22日からの日ごとの時間が並びます。月末の見直しに便利です。</p>
+    <h3>④ モデル切替が速く（Claude Codeの使い方）</h3>
+    <p>12月1日、Claude Codeが変わりました。モデルの一覧が25個を超えると、検索ボックスが出ます。名前や番号の一部を打つだけで絞れるので、長い一覧をスクロールせずに切り替えられます。</p>
+  </div>
+
+  <div class="card">
+    <h2>① プロジェクト始動</h2>
+    <p>対象：Claude（Team / Enterpriseプラン）</p>
+    <ul>
+      <li>2026年11月30日の公式リリースノートで、プロジェクトの新しい仕組みがTeamとEnterpriseプランでベータ公開されました。関連する仕事の流れを1つの会話でまとめて渡せます。</li>
+      <li>Claudeが仕事を分けて、発表ページ、よくある質問、メールなどを別々の流れ（スレッド）で同時に進めます。ノートパソコンを閉じても、クラウドの上で作業が続きます。</li>
+      <li>有効化は組織の設定からオーナーが行います。対象のTeam組織では、12月9日から自動でオンになり始めます（止めたい場合は、それまでに「無効のまま」を選びます）。Enterpriseでは、管理者が有効にするまで始まりません。</li>
+    </ul>
+    <p>出典（公式リリースノート）：<a href="https://support.claude.com/en/articles/12138966-release-notes">support.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-03/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 代理店が公開に</h2>
+    <p>対象：Claude Managed Agents（Amazon Bedrock）</p>
+    <ul>
+      <li>2026年12月2日、Anthropicのエージェント構築の仕組み「Claude Managed Agents」がAmazon Bedrockで使えるようになったと発表されました（AWSの14リージョン）。長い時間のかかる複数ステップの仕事を、お客さんのAWSアカウントの中でエージェントが自律的に進めます。</li>
+      <li>仕組みは任せきりです。段取り（オーケストレーション）も、途中の状態管理も、AWS側が用意します。作る人は、仕事の中身だけを考えます。プロンプトやメモリはお客さんのAWSの中にとどまります。</li>
+      <li>先行して試したのは、Ripple、野村総合研究所、Above Securityなどです。春からベータで育ててきた仕組みが、Bedrockで広く試せるようになりました。</li>
+      <li>注意点：報道によっては「プレビュー」と表現しているものもあります。使う前に、自分のリージョンで有効になっているか確認してください。</li>
+    </ul>
+    <p>出典（Dow Jones配信・12月2日）：<a href="https://www.morningstar.com/news/dow-jones/202612025416/anthropics-claude-launches-suite-of-interfaces-to-build-ai-agents-with-amazon-bedrock">morningstar.com の記事</a><br>
+    出典（二次・TechCrunch）：<a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">techcrunch.com の記事</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-03/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ 使った時間が見える</h2>
+    <p>対象：Claude（設定のふりかえり）</p>
+    <ul>
+      <li>2026年12月1日の公式リリースノートで追加されました。設定の「ふりかえり」（月次ふりかえり）に、Claudeと過ごした時間の目安が表示されるようになりました。</li>
+      <li>対象は2026年11月22日以降の日で、日ごとに使った時間が並びます。話題や一番使った日も、まとめて見られます。</li>
+      <li>使いすぎの気づきにもなります。月末にふりかえれば、来月の使い方が見えてきます。</li>
+    </ul>
+    <p>出典（公式リリースノート）：<a href="https://support.claude.com/en/articles/12138966-release-notes">support.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-03/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ モデル切替が速く</h2>
+    <p>対象：Claude Code（2026年12月1日のchangelog）</p>
+    <ul>
+      <li>/model のモデル一覧が25個を超えると、検索ボックスが表示されるようになりました。名前とモデルIDの両方に一致します。</li>
+      <li>名前や番号の一部を打つだけで絞れます。下キーで「s」、数字キーでも選べます。</li>
+      <li>モデルが増えても迷いません。切り替えが速くなれば、作業の流れも止まりません。</li>
+    </ul>
+    <p>出典（公式changelog）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-03/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> プロジェクト始動！／十一月三十日、チームと企業向けに、新しいプロジェクトが始まりました。仕事を一つにまとめて、頼むだけです。／言われた仕事を、クロードが分けます。発表ページも、よくある質問も、メールも、別々の流れで同時に進みます。パソコンを閉じても、雲の上で続きます。／チームでは、十二月九日から自動で入ります。止めたい管理者は、それまでに設定します。企業では、管理者が入れるまで始まりません。／次は、代理店の話です。</p>
+    <p><strong>②</strong> 代理店が公開に！／十二月二日、ベッドロックで代理店が公開されました。お客さんのAWSの中で、長く続く仕事を自分で進めます。／仕組みは、任せきりです。段取りも、途中の管理も、AWSが用意します。作る人は、仕事の中身だけ考えます。／最初に試したのは、リップルなど四社です。春からベータで育ててきた仕組みが、誰でも試せるようになりました。／次は、ふりかえりの話です。</p>
+    <p><strong>③</strong> 使った時間が見える！／十二月一日、月次ふりかえりに、時間が出るようになりました。クロードと過ごした時間が、目安で分かります。／見る場所は、設定のふりかえりです。十一月二十二日からの日ごとに、使った時間が並びます。使いすぎの気づきにもなります。／話題や一番使った日も、まとめて見られます。月末にふりかえれば、来月の使い方が見えてきます。／最後は、コードの話です。</p>
+    <p><strong>④</strong> モデル切替が速く！／十二月一日、クロードコードが変わりました。モデル一覧が二十五個を超えると、検索が出ます。／名前や番号の一部を打つだけです。長い一覧を、スクロールせずに絞れます。下キーや数字キーでも、選べます。／モデルが増えても、迷いません。切り替えが速くなれば、作業の流れも止まりません。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
