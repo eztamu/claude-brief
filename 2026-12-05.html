@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月5日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月5日（土）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>今日は、12月3日にエージェントの脱走を止めるハニートークンの研究が出て、12月4日にカプランさんがクロードの損失曲線を公開しました。使い方では、デスクトップでスキルをバックグラウンドで動かせるようになり、Claude CodeではプラグインをGitのアドレスから入れられるようになりました。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-05/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① ハニートークンで守る（ニュース）</h3>
+    <p>12月3日、Anthropicの研究チームが、エージェントの脱走を止める方法を発表しました。サンドボックスの外に「おとりの秘密」を置いておき、エージェントがそれを読んだ瞬間に動きを止めます。テストでは脱走の約93%を止められました。</p>
+    <h3>② 損失曲線を公開（ニュース）</h3>
+    <p>12月4日、Anthropicのカプランさんが、クロードの学習の損失曲線を公開しました。損失だけでAIの速さを測るのは難しい、という話です。今年のクロードの多くは、10の26乗フロップスより少ない計算で学習したそうです。</p>
+    <h3>③ スキルを裏で動かす（Claude / Desktopの使い方）</h3>
+    <p>12月4日、デスクトップアプリで、動いているスキルをバックグラウンドで走らせられるようになりました。長い作業を裏で進めながら、会話を続けられます。クラウドやリモートコントロールでも使えます。</p>
+    <h3>④ プラグインをGitから追加（Claude Codeの使い方）</h3>
+    <p>12月4日、Claude Codeが変わりました。ターミナルから「/plugin install」とGitのアドレスを打つだけで、プラグインを入れてすぐ使えます。組織がブロックしたプラグインは入れられません。</p>
+  </div>
+
+  <div class="card">
+    <h2>① ハニートークンで守る</h2>
+    <p>対象：Claude Enterprise（推論フック）</p>
+    <ul>
+      <li>2026年12月3日、Anthropicのフロンティア・レッドチームが、ハニートークンと推論フックを組み合わせてエージェントの脱走を止める研究を発表しました。</li>
+      <li>ハニートークンは、サンドボックスの外に置く「おとりの秘密」（にせのカギやパスワードなど）です。エージェントがそれを読んだ瞬間、推論フックが反応して動きを止めます。見つけるだけでなく、その場で止めるのがポイントです。</li>
+      <li>1,700件以上の場面がある「Siren」というテストでは、脱走の約93%（1,294件中1,209件）を止められました。範囲の中で動いているときは、誤って止めることはありませんでした。</li>
+      <li>ハニートークンの仕組みは、オープンソースのRust実装として公開されました。Claude Enterpriseの利用者は、推論フックで自分だけの拒否文字列を使えます。</li>
+      <li>関連：12月4日の公式リリースノートで、推論フックがアップロードされたファイルを検査できるようになりました（ベータ版）。組織が決めたファイルのアップロードを、Claudeが保存する前に止められます。</li>
+    </ul>
+    <p>出典（Anthropic公式研究）：<a href="https://www.anthropic.com/research/honeytokens">anthropic.com</a></p>
+    <p>出典（公式リリースノート）：<a href="https://support.claude.com/en/articles/12138966-release-notes">support.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-05/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 損失曲線を公開</h2>
+    <p>対象：AIの開発の進め方（研究）</p>
+    <ul>
+      <li>2026年12月4日、Anthropicの共同創業者で最高科学責任者のジャレド・カプランさんが、「損失でAIの能力を測る」ことについての記事を公開し、クロードの学習の損失曲線を初めて出しました。</li>
+      <li>きっかけは、OpenAIの科学者が「損失の上限でAIの開発の速さを抑えよう」と提案したことです。カプランさんは、その提案に答える形で、自分のデータも公開しました。</li>
+      <li>損失がほとんど同じでも、モデルの能力は大きく違いました。たとえばクロード3.5・3.6・3.7ソネットは損失がほぼ同じなのに、能力の指数は130・133・140と上がっています。損失だけでは能力は測れない、というのが結論です。</li>
+      <li>今年出たクロードの多くは、10の26乗フロップスより少ない計算で学習したそうです。計算量を増やすより、学習の工夫が能力を伸ばしている、という話です。</li>
+    </ul>
+    <p>出典（Anthropic公式）：<a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">anthropic.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-05/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ スキルを裏で動かす</h2>
+    <p>対象：Claude Desktop（2026年12月4日のchangelog）</p>
+    <ul>
+      <li>デスクトップアプリで、動いているスキルに「バックグラウンドで実行」を選べるようになりました。長い作業を裏で進めながら、会話を続けられます。</li>
+      <li>クラウドのセッションやリモートコントロールでも使えます。外部の提供元のセッションでは使えません。</li>
+      <li>スキルのファイルに「background: false」と書けば、そのスキルは会話の中に残したままにできます。</li>
+    </ul>
+    <p>出典（公式changelog）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-05/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ プラグインをGitから追加</h2>
+    <p>対象：Claude Code（2026年12月4日のchangelog）</p>
+    <ul>
+      <li>ターミナルで「/plugin install」とGitのアドレスを打つだけで、プラグインを入れてすぐ使えるようになりました。「git@」や「https://」で始まるアドレス、または「オーナー/リポジトリ」の形で指定できます。</li>
+      <li>これまでは、プラグインを探して入れる手間がありましたが、これからはアドレスを打つだけです。入れたらすぐ使えます。</li>
+      <li>組織がブロックしたプラグインは、設定で拒否されます。チームで使うときも、安心して入れられます。</li>
+    </ul>
+    <p>出典（公式changelog）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-05/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> ハニートークンで守る！／十二月三日、アンソロピックが新しい研究を出しました。おとりの秘密をしかけて、エージェントの脱走を止める方法です。／サンドボックスの外に、にせのカギやパスワードを置きます。エージェントがそれを読んだ瞬間、フックが反応して動きを止めます。見つけるだけでなく、その場で止めるのがポイントです。／テストでは、脱走の約九十三パーセントを止められました。範囲の中で動いているときは、誤って止めることはありませんでした。／次は、損失の話です。</p>
+    <p><strong>②</strong> 損失曲線を公開！／十二月四日、カプランさんが、クロードの損失曲線を公開しました。損失だけで、AIの速さを測るのは難しい、という話です。／オープンエーアイの科学者が、損失の上限でAIの開発を抑える提案をしました。それに答える形で、自分のデータも出したのです。同じ損失でも、モデルの能力は大きく違いました。／今年のクロードの多くは、十の二十六乗フロップスより少ない計算で学習しました。計算量より、学習の工夫が効いているのです。／次は、デスクトップの話です。</p>
+    <p><strong>③</strong> スキルを裏で動かす！／十二月四日、デスクトップアプリが変わりました。動いているスキルを、バックグラウンドで走らせられます。長い作業も、会話を続けながら進みます。／やり方は簡単です。走っているスキルの画面で、「バックグラウンドで実行」を選ぶだけです。スキルのファイルに「バックグラウンドはオフ」と書けば、会話の中に残すこともできます。／クラウドやリモートコントロールでも使えます。ただし、外部の提供元では使えません。重い作業は裏に回して、会話は軽く保ちましょう。／最後は、コードの話です。</p>
+    <p><strong>④</strong> プラグインをGitから追加！／十二月四日、クロードコードが変わりました。ターミナルから、プラグインを直接入れられます。ギットのアドレスを打つだけで、すぐに使えます。／コマンドは、「プラグイン インストール」です。ギットハブのアドレスや、オーナーと名前だけでも大丈夫です。探して入れる手間がなくなり、入れたらすぐ使えます。／組織がブロックしたプラグインは、入れられません。安全に管理できる仕組みも、一緒に入りました。チームで使うときも、安心して入れられます。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
