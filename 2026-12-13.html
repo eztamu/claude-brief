@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月13日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月13日（日）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>12月11日、スマホから頼むDispatchが終了し、Coworkはクラウドで動く形になりました。同じ日、Claudeの稼働率の測り方も変わりました。作品の招待は今のアカウントで受け取れるようになり、Codeでは砂場の中で複製できます。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-13/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① Dispatchが終了（ニュース）</h3>
+    <p>12月11日、スマホからメッセージしてパソコンで働かせるDispatchが終了しました。Coworkがクラウドで動くようになったためで、ウェブ・デスクトップ・スマホから仕事を始められます。記憶や会話は、少なくとも30日間は保存できます。</p>
+    <h3>② 稼働率の測り方が変化（ニュース）</h3>
+    <p>12月11日、Claudeの状態ページの稼働率が、障害の発表ではなく、成功したリクエストの割合で計算されるようになりました。5分ごとに測り、モデルやサービスごとに分けて表示します。</p>
+    <h3>③ 招待を今のアカウントで（Claude / Desktopの使い方）</h3>
+    <p>アーティファクト（Claudeが作った作品）の招待が、Claudeで使っていないメールアドレス宛てでも、今のアカウントで受け取れるようになりました。ログインしたまま招待を開くだけです。</p>
+    <h3>④ 砂場の中で複製できる（Claude Codeの使い方）</h3>
+    <p>Claude Codeの12月11日版で、Macのサンドボックス（安全な砂場）の中で、設定をオンにすればGitリポジトリを複製・作成できるようになりました。設定名は sandbox.allowNewRepositories です。</p>
+  </div>
+
+  <div class="card">
+    <h2>① Dispatchが終了</h2>
+    <p>対象：ニュース（Claude公式changelog・2026年12月11日）</p>
+    <ul>
+      <li>Dispatch（スマホからメッセージして、自分のパソコンでClaudeに働かせる機能）は、12月11日に全員向けに終了しました。Dispatchのメッセージはもう送れず、Dispatchで作った定期タスクもパソコンでは動きません。</li>
+      <li>代わりにCoworkがクラウドで動くようになり、ウェブ・デスクトップ・スマホから仕事を始めて確認できます。スマホから続けたい場合は、クラウドのCoworkか、対象プランのProjects（ベータ）を使います。</li>
+      <li>Dispatchの記憶や会話は、自動では移りません。ダウンロードはどのプランでもでき、Pro、Max、Ultraでは非公開プロジェクトへコピーもできます（組織が許可する場合）。</li>
+      <li>保存は、Dispatchを使っていたパソコンで「設定 > デスクトップアプリ」を開きます。選択肢は、終了のお知らせが出てから少なくとも30日間残ります。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/dispatch-is-now-retired">claude.com</a></p>
+    <p>出典（Claude公式ヘルプ）：<a href="https://support.claude.com/en/articles/13947068-what-happened-to-dispatch-in-claude-cowork">support.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-13/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 稼働率の測り方が変化</h2>
+    <p>対象：ニュース（Claude公式changelog・2026年12月11日）</p>
+    <ul>
+      <li>Claudeの状態ページ（status page）の稼働率が、発表された障害からではなく、成功したリクエストの割合で計算されるようになりました。5分ごとの時間枠で測ります。</li>
+      <li>表示は、APIのモデルクラスごと、claude.ai、Claude Codeに分けて出ます。サーバー側のエラー（529を含む）は失敗に数え、利用者側のエラー（4xx、429を含む）は除きます。</li>
+      <li>障害をもとにした従来の稼働率もページに残り、日ごとの範囲や月ごとの数字もダウンロードできます。契約上のSLA（サービス水準の約束）は変わりません。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/status-page-uptime-from-requests">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-13/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ 招待を今のアカウントで</h2>
+    <p>対象：Claude / Desktop（公式changelog・2026年12月10日）</p>
+    <ul>
+      <li>アーティファクトの招待が、Claudeで使っていないメールアドレス宛てに届いても、今使っているClaudeアカウントで受け取れるようになりました。</li>
+      <li>やり方は、そのアカウントにログインしたまま招待を開くだけです。前は、招待されたアドレスのClaudeアカウントが必要でした。</li>
+      <li>対象は、作品の持ち主がPro、Max、Ultraプランの招待です。会社のドメイン制限は、これまでどおり適用されます。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/accept-artifact-invites-existing-account">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-13/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ 砂場の中で複製できる</h2>
+    <p>対象：Claude Code（公式changelog・2026年12月11日版）</p>
+    <ul>
+      <li>Macで、サンドボックス（安全な砂場）の中のコマンドが、プロジェクトの中にGitリポジトリを複製（clone）したり、新しく作ったりできる設定が増えました。</li>
+      <li>設定名は sandbox.allowNewRepositories で、オンにしたときだけ効きます。砂場の外に出ずに、別のリポジトリを取り込んで作業できます。</li>
+      <li>同じ12月11日版では、背景セッションを消すと別のセッションが使っている作業場（worktree）まで消えてしまう問題も直りました。未保存の変更を守る修正です。</li>
+    </ul>
+    <p>出典（Claude Code公式changelog）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-13/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> ディスパッチが終了！／十二月十一日、スマホから頼む機能が終わりました。代わりに、コワークがクラウドで動きます。／ウェブやスマホから、仕事を始めて確認できます。パソコンを開いていなくても、大丈夫です。／記憶や会話は、自動では移りません。設定から、早めに保存してください。／次は、稼働率の話です。</p>
+    <p><strong>②</strong> 稼働率の測り方が変化！／十二月十一日、状態ページの数字の出し方が変わりました。成功したリクエストの割合で、計算します。／五分ごとに測って、モデルやサービスごとに分けます。サーバーのエラーは、失敗に数えます。／利用者側のエラーは、数えません。契約の約束は、変わらないそうです。／次は、招待の受け取り方です。</p>
+    <p><strong>③</strong> 招待を今のアカウントで！／作品の招待が、別のアドレス宛てでも受け取れます。今のアカウントで、開くだけでよいのです。／前は、招待されたアドレスのアカウントが要りました。その手間が、なくなりました。／持ち主が有料プランの作品が対象です。会社のドメイン制限は、そのまま残ります。／最後は、コードの話です。</p>
+    <p><strong>④</strong> 砂場の中で複製できる！／コードの新しい版で、マックの砂場が便利になりました。設定をオンにすると、複製ができます。／砂場の外に出ずに、別の保管庫を取り込めます。プロジェクトの中で、新しく作ることもできます。／別の作業場を消してしまう問題も、直りました。大事な変更を、守ってくれます。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
