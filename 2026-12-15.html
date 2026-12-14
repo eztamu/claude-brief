@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月15日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月15日（火）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>今日は新しい公式発表があります。12月14日に、企業向けにモデルを自動で選ぶ「Auto」と、スマホのホーム画面の部品をClaudeに作らせる機能が発表されました。使い方は、会話をプロジェクトへ移す方法と、VS Codeのターミナルをそのまま質問する方法です。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-15/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① モデル選びは自動で（ニュース）</h3>
+    <p>Claude Enterprise向けに、モデルを自動で選ぶ「Auto」がベータで始まりました。新しい会話の最初のメッセージを読んで、仕事に合うモデルと考える深さを決めます。管理者がオンにすると、最初からAutoになります。</p>
+    <h3>② スマホ画面を自作できる（ニュース）</h3>
+    <p>スマホのホーム画面に置く部品（ウィジェット）を、Claudeに作らせることができるようになりました。見たいものと見た目を伝えるだけです。アプリを閉じていても自動で更新されます。</p>
+    <h3>③ 会話をプロジェクトへ移動（Claude / Desktopの使い方）</h3>
+    <p>自分の会話を、非公開のプロジェクトへ移せるようになりました。会話のメニューから「Move to project」を選び、移したいプロジェクトを選ぶだけです。ただし移動は取り消せません。</p>
+    <h3>④ ターミナルをそのまま質問（Claude Codeの使い方）</h3>
+    <p>VS Codeで、ターミナルの内容をコピーせずにClaudeへ質問できるようになりました。「ビルドがなぜ失敗したか」と聞くだけで、最近のコマンドや開いているファイルを見て答えます。</p>
+  </div>
+
+  <div class="card">
+    <h2>① モデル選びは自動で</h2>
+    <p>対象：ニュース（公式発表・2026年12月14日、Claude Enterprise向けベータ）</p>
+    <ul>
+      <li>「Auto」は、チャットとCoworkが一体になったClaudeで使えるモデル振り分け機能です。管理者がオンにすると、モデル選択の初期値がAutoになります。</li>
+      <li>新しい会話の最初のメッセージを読んで、Haiku 5.5、Sonnet 5.5、Opus 5.5のどれかと、考える深さ（effort）を選びます。短い仕事はHaiku、日常の仕事はSonnet、複雑で重要な仕事はOpusが目安です。</li>
+      <li>振り分け自体に追加料金はなく、その会話は選ばれたモデルの通常料金で課金されます。Anthropicのテストでは全体としてほぼ同額でしたが、小さいモデルを初期値にしていた組織は少し高くなる傾向がありました。</li>
+      <li>利用者は自分で別のモデルに替えることもできます。管理者は組織全体か、選んだ役割だけにオンでき、利用状況はAnalyticsの新しいページで確認できます。ゼロデータ保持などの組織ではまだ使えません。</li>
+    </ul>
+    <p>出典（Claude公式）：<a href="https://claude.com/resources/articles/auto-model-router">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-15/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② スマホ画面を自作できる</h2>
+    <p>対象：ニュース（公式発表・2026年12月14日、Pro / Max / Ultra向けベータ）</p>
+    <ul>
+      <li>iPhone、iPad、Androidのホーム画面に置く自分用の部品（ウィジェット）を、Claudeに作らせられます。見たいものと見た目を伝えるだけで、気に入らなければ直すよう頼めます。</li>
+      <li>例として、次の会議のメモと参加ボタン、発売までの残り日数と残りの仕事、店の注文一覧などがあります。つないだアプリの情報を取り込むこともできます（許可を求められることがあります）。</li>
+      <li>アプリを閉じていても、通常15〜60分ごとに更新されます。7日間アプリを開かないと更新は止まり、開くと再開します。作成も更新の問い合わせもプランの利用量に数えられます。</li>
+      <li>始めるにはClaudeアプリを更新して、ホーム画面のウィジェットを作るよう頼みます。iOS 26.4以降、またはAndroid 12以降が必要です。ベータのため、最初からうまくいかないこともあります。共有はまだできません。</li>
+    </ul>
+    <p>出典（Claude公式）：<a href="https://claude.com/resources/articles/make-widgets">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-15/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ 会話をプロジェクトへ移動</h2>
+    <p>対象：Claude / Desktop（公式changelog・2026年12月14日、Pro / Max / Ultra向けベータ）</p>
+    <ul>
+      <li>自分のClaudeの会話を、自分の非公開プロジェクトへ移せるようになりました。ばらばらに始めた会話を、あとからプロジェクトにまとめられます。</li>
+      <li>使い方は、会話のオプションメニューで「Move to project」を選び、移したいプロジェクトを選ぶだけです。</li>
+      <li>注意点として、移動は取り消せません。移す前に、移し先のプロジェクトを確かめてください。</li>
+      <li>対象は、新しいProjectsを使っているPro、Max、Ultraの利用者で、ベータとして順次展開中です。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/move-chats-into-projects">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-15/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ ターミナルをそのまま質問</h2>
+    <p>対象：Claude Code（公式changelog・2026年12月13日、VS Code拡張）</p>
+    <ul>
+      <li>VS Code拡張で、統合ターミナルで最近実行したコマンドとその出力、タブで開いているファイルについて、Claudeに質問できるようになりました。</li>
+      <li>使い方は、チャットパネルで「ビルドがなぜ失敗したか」と聞くだけです。エラーをプロンプトにコピーする必要がありません。</li>
+      <li>確認の仕方はモードで変わります。Auto（初期値）、Plan、Bypass permissionsでは確認なしで調べることがあり、ManualやAccept editsでは先に確認します。</li>
+      <li>権限ルールで、毎回確認させることも、ターミナルや開いているタブへのアクセスを止めることもできます。サードパーティ提供やテレメトリを切っている環境など、一部では使えません。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/vs-code-reads-terminal-and-tabs">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-15/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> モデル選びは自動で！／十二月十四日、企業向けにオートという仕組みがベータで始まりました。新しい会話ごとに、モデルを自動で選びます。／簡単な仕事は小さいモデル、難しい仕事は大きいモデルです。考える深さも、いっしょに決めてくれます。／管理者がオンにすると、最初からオートになります。自分で別のモデルに替えることもできます。／次は、スマホの話です。</p>
+    <p><strong>②</strong> スマホ画面を自作できる！／十二月十四日、スマホのホーム画面の部品を、クロードに作らせられるようになりました。見たいものと見た目を伝えるだけです。／次の会議や、残りの仕事を大きく出せます。つないだアプリの情報も、取り込めます。／アプリを閉じても、十五分から六十分ごとに更新されます。対象はプロ、マックス、ウルトラのベータです。／次は、会話の整理です。</p>
+    <p><strong>③</strong> 会話をプロジェクトへ移動！／十二月十四日から、自分の会話を、非公開のプロジェクトへ移せるようになりました。ばらばらの会話を、まとめられます。／会話のメニューから、プロジェクトへ移動を選びます。あとは、移したいプロジェクトを選ぶだけです。／ただし、移動は取り消せません。対象はプロ、マックス、ウルトラのベータです。／最後は、コードの話です。</p>
+    <p><strong>④</strong> ターミナルをそのまま質問！／十二月十三日から、ブイエスコードで、ターミナルの内容をそのまま聞けるようになりました。エラーをコピーしなくて済みます。／ビルドがなぜ失敗したかと聞くだけです。最近のコマンドと、開いているファイルも見てくれます。／確認の仕方は、モードで変わります。見せたくないものは、設定で止められます。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
