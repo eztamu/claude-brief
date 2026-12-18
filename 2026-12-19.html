@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月19日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月19日（土）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>今日は新しい公式発表があります。12月18日に発表された、暗証番号やAPIキーを安全なフォームで入力できる話と、自動モードの期限の注意をお伝えします。使い方は、表計算のClaude Sheetsが正式版になった話と、Claude Codeで積み重ねたブランチを一括レビューする方法です。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-19/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① 鍵は安全なフォームで（ニュース）</h3>
+    <p>ブラウザ作業のときに、暗証番号やAPIキーをチャットに貼らず、安全な専用フォームに入力できるようになりました。入力すると、ブラウザがページに自動で入れてくれます。</p>
+    <h3>② 自動モード、期限に注意（ニュース）</h3>
+    <p>2027年2月16日から、自動モードはサーバー側の安全確認が必須になります。古いままだと自動モードが使えなくなるので、製品の更新が必要です。</p>
+    <h3>③ 表計算が正式版に（Claude / Desktopの使い方）</h3>
+    <p>Claude Sheetsが正式版になり、無料プランを含む全プランへ広がっています。管理表や予算表を頼むと、タブと数式のある表を作ってくれて、一緒に編集できます。</p>
+    <h3>④ 積み重ねを一括レビュー（Claude Codeの使い方）</h3>
+    <p>新しいコマンドで、積み重ねたブランチをまとめて一度にレビューできるようになりました。指摘はブランチごとに分かれて表示されます。</p>
+  </div>
+
+  <div class="card">
+    <h2>① 鍵は安全なフォームで</h2>
+    <p>対象：ニュース（Claude公式changelog・2026年12月18日）</p>
+    <ul>
+      <li>ブラウザ作業のときに、暗証番号（PIN）やAPIキーをチャットに貼り付ける代わりに、安全な専用フォームに入力できるようになりました。</li>
+      <li>フォームに入力すると、ブラウザがその内容をページの入力欄に自動で入れてくれます。大事な鍵を会話の中に残さずに済みます。</li>
+      <li>使えるのは、Coworkの組み込みブラウザ、Claude in Chrome、クラウドブラウザです。</li>
+      <li>Pro、Max、Ultraと、対象のTeam、Enterpriseプランへ順次広がっています。TeamとEnterpriseにはクラウドブラウザは含まれません。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/secure-form-pins-and-api-keys">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-19/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 自動モード、期限に注意</h2>
+    <p>対象：ニュース（Claude公式changelog・2026年12月18日）</p>
+    <ul>
+      <li>2027年2月16日から、自動モード（auto mode）はサーバー側の安全確認が必須になり、手元側だけの確認では動かなくなります。</li>
+      <li>使い続けるには、Claude Codeを2.1.345以降、Claude Desktopを19.9903.1以降に更新してください。</li>
+      <li>ゲートウェイやプロキシを使っている場合は、リクエストと応答を変えずに通し、Claudeのモデルへ届くことを確認してください。</li>
+      <li>スクリプトやCIで claude -p を使う場所も更新が必要です。対応しないと、自動モードが使えなくなったり、はっきりしたエラーなしに失敗したりする場合があります。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/auto-mode-changes-february-16">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-19/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ 表計算が正式版に</h2>
+    <p>対象：Claude / Desktop（Claude公式changelog・2026年12月17日）</p>
+    <ul>
+      <li>Claude Sheetsが正式版になり、無料プランを含む全プランへ順次広がっています。</li>
+      <li>チャットで管理表、予算表、計算モデルを頼むと、タブと数式のある表を作ってくれて、あなたやチームとClaudeが一緒に編集し続けられます。</li>
+      <li>新しく、コネクターからタブを埋めてワンクリックで更新できる接続シート、スライダーで試算できる動的シート、言葉で頼めるグラフ、大きな表の案内ツアーも使えます。</li>
+      <li>ピボットテーブルやフィルタービュー、使える関数も増え、大きな表にも対応しました。まず「来月の予算表を作って」と頼んでみてください。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/claude-sheets-is-generally-available">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-19/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ 積み重ねを一括レビュー</h2>
+    <p>対象：Claude Code（公式changelog・2026年12月17日、v2.1.352）</p>
+    <ul>
+      <li>Claude Codeに /code-review --stack が追加されました。いまのブランチと、その土台になっている積み重ねたブランチを、一度の実行でまとめてレビューできます。</li>
+      <li>見つかった指摘はブランチごとに分かれて表示されるので、どの変更の問題か分かりやすくなります。</li>
+      <li>--comment を付けると、指摘ごとに、そのブランチのプルリクエストへコメントが入ります。</li>
+      <li>試すときは、まず claude --version で自分のバージョンを確認してください。公式changelogの12月17日の更新に載っています。</li>
+    </ul>
+    <p>出典（Claude Code公式changelog）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-19/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> 鍵は安全なフォームで！／十二月十八日、暗証番号やエーピーアイキーを、安全な専用フォームに入力できるようになりました。／チャットに貼らなくて済みます。入力すると、ブラウザがページに入れてくれます。／プロなどのプランへ、順次広がっています。／次は、期限の注意です。</p>
+    <p><strong>②</strong> 自動モード、期限に注意！／二千二十七年二月十六日から、自動モードはサーバー側の安全確認が必須になります。／古いままだと、使えなくなる場合があります。製品の更新が必要です。／スクリプトで使う場所も、忘れずに更新してください。／次は、表計算の話です。</p>
+    <p><strong>③</strong> 表計算が正式版に！／十二月十七日、クロード・シーツが正式版になり、無料プランにも広がっています。／予算表を頼むと、タブと数式のある表を作ってくれて、一緒に編集できます。／スライダーで試算したり、グラフを頼んだりもできます。／最後は、コードの話です。</p>
+    <p><strong>④</strong> 積み重ねを一括レビュー！／十二月十七日、積み重ねたブランチを、まとめて一度にレビューできるようになりました。／指摘はブランチごとに分かれて表示されます。／コメントを付ければ、各プルリクエストに入ります。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
