@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月20日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月20日（日）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>今日は新しい公式発表があります。12月18日に発表された、AI研究への歯止めを広げる話と、ブラウザのログインを保存できる話をお伝えします。使い方は、コネクターでファイルを送受信する方法と、Claude CodeでMCPサーバーのスキルが正式版になった話です。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-20/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① AI研究に歯止め拡大（ニュース）</h3>
+    <p>次のOpusモデルから、言語モデルの土台作り（事前学習）の研究を止めるようになります。止められた作業は前のモデルで続けられ、止まったことは見える形で知らされます。</p>
+    <h3>② ログインを覚える（ニュース）</h3>
+    <p>ブラウザ作業のログインを一度保存すれば、次からClaudeのクラウドブラウザが代わりにログインしてくれます。パスワードはClaudeには見えず、標準ではパスキーと毎回の承認で守られます。</p>
+    <h3>③ コネクターで送受信（Claude / Desktopの使い方）</h3>
+    <p>つないだアプリへファイルを送ったり、アプリのファイルを受け取ったりできる機能が正式版になりました。作った資料をクラウドストレージへ置くような頼み方ができます。</p>
+    <h3>④ MCPスキル正式版（Claude Codeの使い方）</h3>
+    <p>MCPサーバーが道具と一緒に渡す「スキル」（仕事の手順書）が正式版になりました。Proなどのプランでは設定なしで最初から有効です。</p>
+  </div>
+
+  <div class="card">
+    <h2>① AI研究に歯止め拡大</h2>
+    <p>対象：ニュース（Anthropic公式・2026年12月18日）</p>
+    <ul>
+      <li>次のOpusモデルから、言語モデル（LLM）の事前学習の研究をブロックします。対象は学習データ、トークナイザー、モデルアーキテクチャ、オプティマイザー、スケーリングで、モデルの大きさは問いません。</li>
+      <li>ブロックは利用者に見える形で知らされ、止められた作業は前のClaudeモデルで続けられます（アプリでは自動、APIでは任意設定）。</li>
+      <li>公開モデル側でも、Claude Fable 5.2以降、LLM研究の上達が遅くなるよう学習方法を変えています。ねらいは、この分野でClaude Opus 5.5の能力を大きく超えないことです。</li>
+      <li>金融モデル、推薦システム、不正検知など、LLM以外のモデルの仕事は対象外です。Anthropic社内の研究用モデルにはこの制限はありません。</li>
+      <li>あわせて、次の大規模な事前学習を少なくとも6週間遅らせ、新しいモデルを研究に使う前の14日間の待ち時間を試しているとも書かれています。</li>
+    </ul>
+    <p>出典（Anthropic公式）：<a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">anthropic.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-20/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② ログインを覚える</h2>
+    <p>対象：ニュース（Claude公式changelog・2026年12月18日）</p>
+    <ul>
+      <li>ブラウザ作業でサイトにログインしたとき「Save for next time（次回のために保存）」を選ぶと、次からClaudeのクラウドブラウザが代わりにログインしてくれます。</li>
+      <li>パスワードを入力するのはブラウザで、パスワード欄はClaudeには見えません。</li>
+      <li>標準では保存したパスワードはパスキーで守られ、ログインのたびにあなたの承認が必要です。「Always allow（常に許可）」にすると、多くの場合は承認なしでログインできますが、その場合はAnthropicが暗号鍵を持ちます。</li>
+      <li>現在はベータで、アメリカのPro、Max、Ultraプランへ順次拡大中です。ウェブ、Mac、iOSのクラウドブラウザで、ClaudeとClaude Duetで使えます。</li>
+      <li>多くの銀行やシングルサインオン（SSO）など、保存できないログインもあります。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/saved-logins-for-browser-tasks">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-20/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ コネクターで送受信</h2>
+    <p>対象：Claude / Desktop（Claude公式changelog・2026年12月18日）</p>
+    <ul>
+      <li>対応する接続アプリへファイルを送ったり、アプリが用意したファイルを受け取ったりできる機能が正式版になりました。</li>
+      <li>たとえば、Claudeが作った資料をクラウドストレージへ置くよう頼めます。ファイル対応を追加したディレクトリコネクターで使え、アプリごとに最初の送信ではClaudeが確認します。</li>
+      <li>使えるのはウェブ、Claude Desktop、iOS、Android、Claude Code（ウェブ版Claude Codeを除く）です。</li>
+      <li>Pro、Max、Ultraプランでは有効です。無料プランはチャット内のみで順次拡大中、TeamとEnterpriseプランは所有者がオンにするまでオフです。</li>
+      <li>試すときは、まず対応コネクターをつないで「この資料を保存先へ送って」と頼んでみてください。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/files-now-work-with-connectors">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-20/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ MCPスキル正式版</h2>
+    <p>対象：Claude Code（Claude公式changelog・2026年12月18日）</p>
+    <ul>
+      <li>MCPサーバーが道具（ツール）と一緒に渡すスキルが正式版になりました。スキルは、その仕事をうまくやるための手順書です。</li>
+      <li>Pro、Max、Ultraプランでは、切り替え設定なしで最初から有効です。MCPサーバーをつなぐだけで、道具と手順書の両方を受け取れます。</li>
+      <li>TeamとEnterpriseプランでは今はオフで、組織がオンにできます。</li>
+      <li>2027年1月21日に、対象のTeamとEnterpriseメンバーでは標準でオンになります。管理者は、それまでに2つの設定を変えればオフのままにできます。</li>
+      <li>試すときは、スキルを配るMCPサーバーをつないで、いつもの作業を頼んでみてください。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/skills-from-mcp-servers-are-generally-available">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-20/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> AI研究に歯止め拡大！／次のオーパスから、言語モデルの土台作りの研究を止めます。／十二月十八日、アンソロピックが発表しました。対象は、学習データ、トークナイザー、モデルの形、最適化、規模の拡大です。／止められた作業は、前のモデルで続けられます。止まったことは、利用者にも見える形で知らされます。／金融モデルや不正検知など、言語モデル以外の仕事は対象外です。社内の研究用モデルにも、この制限はありません。／次は、ログインの話です。</p>
+    <p><strong>②</strong> ログインを覚える！／一度保存すれば、次からクロードのブラウザが代わりに入ってくれます。／十二月十八日、保存ログインがベータで始まりました。ブラウザ作業でログインしたとき、次回のために保存を選ぶだけです。／パスワードはクロードには見えません。標準ではパスキーで守られ、ログインのたびにあなたの承認が必要です。／ただし今は、アメリカのプロなどのプランへ順次拡大中です。多くの銀行や、シングルサインオンは保存できません。／次は、ファイルの話です。</p>
+    <p><strong>③</strong> コネクターで送受信！／作ったファイルを、つないだアプリへそのまま送れるようになりました。／十二月十八日に正式版になりました。対応する接続アプリへファイルを送ったり、アプリのファイルを受け取ったりできます。／たとえば、作った資料をクラウドストレージへ置く頼み方ができます。アプリごとに、最初の送信では確認が入ります。／ウェブ、デスクトップ、スマホで使えます。チームと企業プランでは、管理者がオンにするまで使えません。／最後は、コードの話です。</p>
+    <p><strong>④</strong> エムシーピースキル正式版！／道具と一緒に、使い方の手順書も届くようになりました。／十二月十八日、エムシーピーサーバーが渡すスキルが正式版になりました。プロなどのプランでは、設定なしで最初から有効です。／スキルは、仕事をうまくやるための手順書です。道具だけでは分からない進め方を、クロードが受け取れます。／チームと企業プランでは今はオフです。二千二十七年一月二十一日に、対象メンバーでは標準でオンになります。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
