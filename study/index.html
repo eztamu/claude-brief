@@ -54,6 +54,17 @@
               border-radius:999px; padding:2px 12px; font-size:13px; }
   .ltitle { font-size:17px; font-weight:700; margin:9px 0 4px; }
   .ltarget { color:#5b6b7c; font-size:14px; }
+  .honq { font-size:18px; font-weight:700; line-height:1.7; background:#fff7ed;
+           border:2px solid #fed7aa; border-radius:14px; padding:16px; }
+  details.hona { margin-top:12px; }
+  details.hona summary { cursor:pointer; font-weight:700; color:#2563eb; padding:8px 2px; }
+  details.hona p { background:#f0fdf4; border:2px solid #bbf7d0; border-radius:14px;
+                    padding:14px 16px; line-height:1.8; margin:8px 0 0; }
+  .evalrow { display:flex; flex-wrap:wrap; gap:8px; }
+  .evalrow button { font:inherit; font-weight:700; font-size:15px; padding:10px 14px;
+                     border:2px solid #bfdbfe; border-radius:999px; background:#eff6ff;
+                     color:#1c2b3a; cursor:pointer; }
+  .evalrow button.sel { background:#2563eb; border-color:#2563eb; color:#fff; }
   footer { color:#7c8da0; font-size:13px; text-align:center; margin-top:18px; line-height:1.7; }
 </style>
 </head>
@@ -65,17 +76,63 @@
   </header>
 
   <section>
-    <h2>今日やること（0/6）</h2>
+    <h2>今日やること（0/7）</h2>
     <div class="sub">上から順にやればOK。終わったものには ✓ が付きます。</div>
-    <ul class="tasks"><li class=""><span class="check"></span>デイリーミッション：演習問題 1件</li><li class=""><span class="check"></span>デイリーミッション：暗記カード 1件</li><li class=""><span class="check"></span>デイリーミッション：動画視聴 1件</li><li class=""><span class="check"></span>12月模試パックを 8 件進める（累計 8 件が目標）</li><li class=""><span class="check"></span>暗記を 7 個進める（280 → 287）</li><li class=""><span class="check"></span>Next Lesson 英語：高校英文法「接続詞〈時〉」</li></ul>
+    <ul class="tasks"><li class=""><span class="check"></span>デイリーミッション：演習問題 1件</li><li class=""><span class="check"></span>デイリーミッション：暗記カード 1件</li><li class=""><span class="check"></span>デイリーミッション：動画視聴 1件</li><li class=""><span class="check"></span>12月模試パック：今日は累計 8 件まで進める（あと 8 件）</li><li class=""><span class="check"></span>暗記：今日は 287 まで進める（あと 7 個）</li><li class=""><span class="check"></span>Next Lesson 英語：高校英文法「接続詞〈時〉」</li><li id="honshitsu-task" class=""><span class="check"></span>本質トレーニング：応用チェック（下のカード）</li></ul>
   </section>
+
+
+  <section>
+    <h2>本質トレーニング：応用チェック</h2>
+    <div class="sub">1日1問、5〜10分。答えは声に出すか、1〜2文で書いてみよう。分からなければ「分からない。ここまでは考えた」でOK。</div>
+    <div class="honq">When I ___ home tomorrow, I will call you.（get）に入る形を答えて、なぜ will get ではないのかを1〜2文で説明してみよう。</div>
+    <details class="hona">
+      <summary>自分の答えを出してから、模範解答を開く</summary>
+      <p>get が入ります。when の節は「時」を表す副詞節で、未来の出来事でも、主節の will が未来を担うため、節の中は現在形で表すのが英語のルールです。つまり「未来かどうか」ではなく「その節が何の役割か」で形が決まります。なお、When will you get home? のように when が疑問詞の場合は未来形を使います。</p>
+    </details>
+    <div class="sub" style="margin-top:14px">自己評価を選んでね（この端末に記録されます）</div>
+    <div class="evalrow">
+      <button type="button" data-eval="1">① 手順しか言えない</button>
+      <button type="button" data-eval="2">② 原理を言える</button>
+      <button type="button" data-eval="3">③ 条件が変わっても言える</button>
+    </div>
+    <div class="legend" id="eval-history"></div>
+  </section>
+<script>
+(function () {
+  var KEY = "honshitsu-eval", today = "2026-12-20";
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+  function render() {
+    var log = load(), cur = log[today];
+    document.querySelectorAll(".evalrow button").forEach(function (b) {
+      b.classList.toggle("sel", String(cur) === b.dataset.eval);
+    });
+    var li = document.getElementById("honshitsu-task");
+    if (li && cur) { li.classList.add("done"); li.querySelector(".check").textContent = "✓"; }
+    var days = Object.keys(log).sort().slice(-7);
+    document.getElementById("eval-history").textContent = days.length
+      ? "最近の自己評価：" + days.map(function (dt) {
+          return dt.slice(5).replace("-", "/") + " " + "①②③"[log[dt] - 1];
+        }).join("　")
+      : "";
+  }
+  document.querySelectorAll(".evalrow button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var log = load(); log[today] = Number(b.dataset.eval);
+      try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) {}
+      render();
+    });
+  });
+  render();
+})();
+</script>
 
   <section>
     <h2>12月模試パック：12/24（木）まで</h2>
     <div class="sub">12/23に終わらせる計画です。12/24は予備日。</div>
     <div class="big">0<small> / 30 件（残り 30 件）</small></div>
     <div class="bar"><div class="fill" style="width:0%"></div></div>
-    <span class="status ok">予定どおり進んでいます</span>
+    <span class="status ok">今日からスタートです</span>
     <div style="height:14px"></div>
     
         <div class="dayrow today">
