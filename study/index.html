@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学習ボード 高1</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;
+         background:#eef3fb; color:#1c2b3a; }
+  .wrap { max-width:760px; margin:0 auto; padding:16px 14px 40px; }
+  header { background:linear-gradient(135deg,#2563eb,#0ea5e9); color:#fff;
+            border-radius:18px; padding:20px; }
+  header h1 { margin:0 0 6px; font-size:28px; }
+  header .meta { font-size:14px; opacity:.92; }
+  section { background:#fff; border-radius:18px; padding:18px; margin-top:14px;
+             box-shadow:0 2px 10px rgba(30,60,110,.08); }
+  h2 { margin:0 0 4px; font-size:20px; }
+  .sub { color:#5b6b7c; font-size:14px; margin-bottom:12px; }
+  .big { font-size:40px; font-weight:800; line-height:1.1; }
+  .big small { font-size:18px; color:#5b6b7c; font-weight:600; }
+  .bar { height:20px; background:#e3ebf7; border-radius:999px; overflow:hidden; margin:10px 0 6px; }
+  .bar .fill { height:100%; background:linear-gradient(90deg,#22c55e,#16a34a); border-radius:999px; }
+  .bar .fill.blue { background:linear-gradient(90deg,#38bdf8,#2563eb); }
+  .bar .fill.orange { background:linear-gradient(90deg,#fbbf24,#f97316); }
+  .status { display:inline-block; padding:6px 14px; border-radius:999px; font-weight:700; font-size:15px; }
+  .status.ok { background:#dcfce7; color:#166534; }
+  .status.warn { background:#ffedd5; color:#9a3412; }
+  ul.tasks { list-style:none; margin:0; padding:0; }
+  ul.tasks li { display:flex; gap:12px; align-items:center; padding:13px 10px;
+                 border-bottom:1px solid #e8eef6; font-size:17px; font-weight:600; }
+  ul.tasks li:last-child { border-bottom:none; }
+  ul.tasks li.done { color:#94a3b8; text-decoration:line-through; }
+  .check { flex:0 0 30px; width:30px; height:30px; border:3px solid #2563eb; border-radius:9px;
+            display:flex; align-items:center; justify-content:center; color:#fff; font-size:19px; }
+  li.done .check { background:#22c55e; border-color:#22c55e; }
+  .dayrow { display:flex; gap:10px; align-items:center; padding:9px 8px; border-radius:12px; }
+  .dayrow.today { background:#eff6ff; outline:2px solid #bfdbfe; }
+  .daylabel { flex:0 0 92px; font-weight:700; font-size:15px; }
+  .daylabel span { display:block; color:#5b6b7c; font-size:12px; font-weight:600; }
+  .daybars { flex:1; display:flex; flex-direction:column; gap:4px; }
+  .minibar { height:11px; background:#e3ebf7; border-radius:999px; overflow:hidden; }
+  .minibar i { display:block; height:100%; border-radius:999px; }
+  .minibar.plan i { background:#93c5fd; }
+  .minibar.actual i { background:#16a34a; }
+  .daynum { flex:0 0 76px; font-size:13px; color:#41566b; text-align:right; line-height:1.5; }
+  .legend { font-size:13px; color:#5b6b7c; margin-top:8px; }
+  .legend b.plan { color:#3b82f6; } .legend b.actual { color:#16a34a; }
+  .lessons { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  @media (max-width:560px) { .lessons { grid-template-columns:1fr; } }
+  .lesson { border:2px solid #dbeafe; border-radius:14px; padding:14px; }
+  .lesson.done { border-color:#bbf7d0; background:#f0fdf4; }
+  .subject { display:inline-block; background:#2563eb; color:#fff; font-weight:700;
+              border-radius:999px; padding:2px 12px; font-size:13px; }
+  .ltitle { font-size:17px; font-weight:700; margin:9px 0 4px; }
+  .ltarget { color:#5b6b7c; font-size:14px; }
+  footer { color:#7c8da0; font-size:13px; text-align:center; margin-top:18px; line-height:1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>学習ボード 高1</h1>
+    <div class="meta">12/20（日）　Lv.25・197コイン　／　実績は 2026-12-20 11:00 時点（毎日19時に更新）</div>
+  </header>
+
+  <section>
+    <h2>今日やること（0/6）</h2>
+    <div class="sub">上から順にやればOK。終わったものには ✓ が付きます。</div>
+    <ul class="tasks"><li class=""><span class="check"></span>デイリーミッション：演習問題 1件</li><li class=""><span class="check"></span>デイリーミッション：暗記カード 1件</li><li class=""><span class="check"></span>デイリーミッション：動画視聴 1件</li><li class=""><span class="check"></span>12月模試パックを 8 件進める（累計 8 件が目標）</li><li class=""><span class="check"></span>暗記を 7 個進める（280 → 287）</li><li class=""><span class="check"></span>Next Lesson 英語：高校英文法「接続詞〈時〉」</li></ul>
+  </section>
+
+  <section>
+    <h2>12月模試パック：12/24（木）まで</h2>
+    <div class="sub">12/23に終わらせる計画です。12/24は予備日。</div>
+    <div class="big">0<small> / 30 件（残り 30 件）</small></div>
+    <div class="bar"><div class="fill" style="width:0%"></div></div>
+    <span class="status ok">予定どおり進んでいます</span>
+    <div style="height:14px"></div>
+    
+        <div class="dayrow today">
+          <div class="daylabel">12/20（日）<span>＋8件</span></div>
+          <div class="daybars">
+            <div class="minibar plan"><i style="width:27%"></i></div>
+            <div class="minibar actual"><i style="width:0%"></i></div>
+          </div>
+          <div class="daynum">予定 8<br>実績 0</div>
+        </div>
+        <div class="dayrow">
+          <div class="daylabel">12/21（月）<span>＋8件</span></div>
+          <div class="daybars">
+            <div class="minibar plan"><i style="width:53%"></i></div>
+            <div class="minibar actual"><i style="width:0%"></i></div>
+          </div>
+          <div class="daynum">予定 16<br>実績 －</div>
+        </div>
+        <div class="dayrow">
+          <div class="daylabel">12/22（火）<span>＋7件</span></div>
+          <div class="daybars">
+            <div class="minibar plan"><i style="width:77%"></i></div>
+            <div class="minibar actual"><i style="width:0%"></i></div>
+          </div>
+          <div class="daynum">予定 23<br>実績 －</div>
+        </div>
+        <div class="dayrow">
+          <div class="daylabel">12/23（水）<span>＋7件</span></div>
+          <div class="daybars">
+            <div class="minibar plan"><i style="width:100%"></i></div>
+            <div class="minibar actual"><i style="width:0%"></i></div>
+          </div>
+          <div class="daynum">予定 30<br>実績 －</div>
+        </div>
+    <div class="legend"><b class="plan">■ 予定（累計）</b>　<b class="actual">■ 実績（累計）</b></div>
+  </section>
+
+  <section>
+    <h2>暗記：英語語彙 A1 Part 1：12/22（火）までに完了</h2>
+    <div class="big">280<small> / 300（残り 20）</small></div>
+    <div class="bar"><div class="fill orange" style="width:93%"></div></div>
+  </section>
+
+  <section>
+    <h2>Next Lesson</h2>
+    <div class="sub">次に進めるレッスンです。</div>
+    <div class="lessons">
+      <div class="lesson ">
+        <div class="subject">英語</div>
+        <div class="ltitle">高校英文法「接続詞〈時〉」</div>
+        <div class="ltarget">目安 12/20（日）</div>
+      </div>
+      <div class="lesson ">
+        <div class="subject">数学</div>
+        <div class="ltitle">数I・2次関数「2次不等式(2)」</div>
+        <div class="ltarget">目安 12/21（月）</div>
+      </div></div>
+  </section>
+
+  <section>
+    <h2>1月模試パック：1/31（日）まで</h2>
+    <div class="sub">12/25（金）から開始。38日間で1日約8件ペース。</div>
+    <div class="big">0<small> / 287 件</small></div>
+    <div class="bar"><div class="fill blue" style="width:0%"></div></div>
+  </section>
+
+  <footer>デイリーミッション（演習・暗記・動画 各1件）は毎日。<br>このページの実績は毎日19時に自動で更新されます。</footer>
+</div>
+</body>
+</html>
