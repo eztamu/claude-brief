@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月21日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月21日（日）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>週末に新しい公式発表はありませんでした。直近の公式発表から、道具が返した画像をClaudeが見られるようになった話と、顧客のデータを残さない仕組みの話をお伝えします。使い方は、プラグインへのログインをClaudeアカウントで済ませる方法と、Claude Codeの自動モードに禁止ルールを見せる変更です。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-21/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① 画像も見えるように（ニュース）</h3>
+    <p>外部の道具が返した画像を、今までは「画像が返ってきました」という文字でしか受け取れませんでした。これからは画像そのものがClaudeに渡るので、グラフなどを見て答えられます。</p>
+    <h3>② 顧客データ残さない（ニュース）</h3>
+    <p>Claudeで作った製品を使う顧客にも、「データを残さない」約束を提供できるようになりました。安全の見張り付きで、一番強いモデルを使えます。</p>
+    <h3>③ プラグインも同じ鍵で（Claude / Desktopの使い方）</h3>
+    <p>対応プラグインへの登録やログインを、Claudeのアカウントで済ませられます。サービスごとに別のログインを作る手間が減ります。</p>
+    <h3>④ 禁止ルールを見せる（Claude Codeの使い方）</h3>
+    <p>自動モードのClaudeに、設定で決めた「やってはいけないこと」の一覧が先に見えるようになりました。禁止にぶつかる回数が減るはずです。</p>
+  </div>
+
+  <div class="card">
+    <h2>① 画像も見えるように</h2>
+    <p>対象：ニュース（Claude公式changelog・2026年12月18日）</p>
+    <ul>
+      <li>リモートMCPサーバーの道具が画像を返したとき、MCPコネクターがその画像そのものをClaudeに渡すようになりました。</li>
+      <li>今まではClaudeは画像を見られず、「道具が画像を返しました」という1行の文字だけを受け取っていました。</li>
+      <li>対象は、Messages APIから直接リモートMCPサーバーにつなぐ開発者向けのベータです。</li>
+      <li>有効にするには、MCPのベータヘッダーに mcp-client-2026-11-21 だけを送ります。</li>
+      <li>グラフや画面の画像を返す道具なら、Claudeが中身を見て答えられるようになります。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/mcp-tool-images-on-the-messages-api">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-21/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 顧客データ残さない</h2>
+    <p>対象：ニュース（Claude公式changelog・2026年12月17日）</p>
+    <ul>
+      <li>Claudeで製品を作る会社が、自社の対象顧客にも「ゼロデータ保持（ZDR）」、つまりデータを残さない約束を提供できるようになりました。現在ベータです。</li>
+      <li>仕組みの名前はEnterprise Frontier Safeguards（EFS）で、悪用の兆しを自動で見張る安全監視が付きます。</li>
+      <li>顧客は、データを残さない約束のまま、一番高性能なモデルを製品の中で使えます。</li>
+      <li>対応はClaude Platform、AWS上のClaude Platform、Amazon Bedrock、Google Cloud上のClaudeで、Microsoft Foundryは近日対応予定です。</li>
+      <li>提供できる会社には、開始手順の案内が届きます。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-21/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ プラグインも同じ鍵で</h2>
+    <p>対象：Claude / Desktop（Claude公式changelog・2026年12月16日）</p>
+    <ul>
+      <li>対応プラグインへの新規登録やログインを、Claudeのアカウントで済ませられるようになりました。別のログインを新しく作らずにプラグインを追加できます。</li>
+      <li>現在ベータで、無料、Pro、Max、Ultra、Teamプランが対象です。使えるのはアカウント作成とログインだけです。</li>
+      <li>対応例はAirtable、Evernote、monday.com、Netlify、Sentry、Supabase、Vercel、Zapier、Zohoなどです。HubSpotとPlaudは近日対応予定です。</li>
+      <li>試すときは、対応プラグインの登録画面で「Claudeでログイン」のような選択肢を探してください。</li>
+    </ul>
+    <p>出典（Claude公式changelog）：<a href="https://claude.com/changelog/sign-in-with-claude-is-now-available">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-21/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ 禁止ルールを見せる</h2>
+    <p>対象：Claude Code（Claude Code公式changelog・2026年12月18日）</p>
+    <ul>
+      <li>自動モードで、設定に書いた禁止ルール（permissions.deny、autoMode.soft_deny、autoMode.hard_deny）がClaude本人にも見えるようになりました。すべての提供元で有効です。</li>
+      <li>先に禁止事項が分かれば、Claudeがそれを避けて進めるので、ブロックにぶつかる回数が減ります。</li>
+      <li>同じ更新で、危険な削除につながる find コマンド（-prune と -delete の組み合わせ）は実行を断るようになりました。MacとLinuxが対象です。</li>
+      <li>止められたサイトやコマンドを断って次へ進む ctrl+x d も追加されています。</li>
+      <li>試すときは、禁止ルールを設定に書いたうえで自動モードを使い、止まる回数が減るか見てください。</li>
+    </ul>
+    <p>出典（Claude Code公式changelog）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-21/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> 画像も見えるように！／道具が返した画像を、クロードがそのまま見られるようになりました。／十二月十八日、エムシーピーコネクターが変わりました。今までは、画像が返ってきたという文字だけが届いていました。／これからは画像そのものが渡ります。グラフや画面を見て、クロードが答えられます。／対象は、メッセージAPIを使う開発者向けのベータです。有効化には、決まった合言葉を送ります。／次は、データの話です。</p>
+    <p><strong>②</strong> 顧客データ残さない！／クロードで作った製品でも、顧客のデータを残さない約束ができます。／十二月十七日にベータが始まりました。製品を作る会社が、対象の顧客へこの約束を提供できます。／悪用の兆しを見張る安全監視も付きます。約束のまま、一番強いモデルを使えます。／対応はクロード基盤や、アマゾン、グーグルのクラウドです。提供できる会社には案内が届きます。／次は、ログインの話です。</p>
+    <p><strong>③</strong> プラグインも同じ鍵で！／対応プラグインの登録やログインを、クロードのアカウントで済ませられます。／十二月十六日にベータが始まりました。別のログインを作らずに、プラグインを追加できます。／対象は無料からチームまでのプランです。使えるのは、アカウント作成とログインだけです。／エアテーブルやザピアなど、多くのサービスが対応しています。登録画面で選択肢を探してみてください。／最後は、コードの話です。</p>
+    <p><strong>④</strong> 禁止ルールを見せる！／自動モードのクロードに、やってはいけないことの一覧が先に見えます。／十二月十八日の更新です。設定に書いた禁止ルールが、クロード本人にも伝わるようになりました。／先に分かれば避けて進めます。ブロックにぶつかる回数が減るはずです。／危険な削除コマンドを断る守りも追加されました。止められたら断って次へ進むキーもあります。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
