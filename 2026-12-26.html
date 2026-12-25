@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月26日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月26日（土）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>今日は新しい公式発表はありません。そこで、新着ではなく最近の話題から、途中で止まっても続きから再開できる仕組みと、作業時間の見積もり改善を取り上げます。使い方は、期間限定のバディと、開く前に聞いてくれる砂場設定です。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-26/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① 続きから再開できる（ニュース・最近の話題）</h3>
+    <p>長い答えが途中で止まっても、最初からやり直さず続きから再開できる仕組みがベータで始まりました。止まった場所を示す合言葉を受け取り、それを送り返します。</p>
+    <h3>② 時間の見積もり改善（ニュース・最近の話題）</h3>
+    <p>Opus 5.6とSonnet 5.6が、自分の作業にかかる時間をより現実的に見積もるようになりました。書く速さをあらかじめ教える仕組みです。</p>
+    <h3>③ バディをかえそう（Claude / Desktopの使い方）</h3>
+    <p>入力欄の横に小さな相棒が座る期間限定機能が戻っています。1月3日までで、DesktopのCodeタブでも /buddy と打つだけです。</p>
+    <h3>④ 開く前に聞いてくれる（Claude Codeの使い方）</h3>
+    <p>大事なフォルダを、完全に閉じるか開け放つかではなく、開く前に毎回聞いてもらう中間の守り方が増えました。</p>
+  </div>
+
+  <div class="card">
+    <h2>① 続きから再開できる</h2>
+    <p>対象：ニュース（Claude公式Platformリリースノート・2026年12月22日、新着ではなく最近の話題）</p>
+    <ul>
+      <li>Resumable Messagesがベータで始まりました。長い答えが文字数の上限や時間切れで止まっても、1つの返答を複数のリクエストにまたがって続けられます。</li>
+      <li>止まったときは再開用の合言葉（トークン）が返ります。完成した部分と一緒に送り返すと、止まった場所から続きが返ってきます。合言葉の有効期限は24時間です。</li>
+      <li>使い方の入口は、ベータ用ヘッダー resumption-2026-10-08 と resumption の有効化です。SDK側で自動再開させる方法もありますが、再開のたびに料金がかかるため回数の上限設定が必要です。</li>
+      <li>短い答えでは合言葉が返らないこともあります。長いガイドや大きな出力など、途中で止まると困る場面向けの仕組みです。</li>
+    </ul>
+    <p>出典（Claude公式）：<a href="https://platform.claude.com/docs/en/build-with-claude/resumption">platform.claude.com</a></p>
+    <p>出典（Claude公式・リリースノート）：<a href="https://platform.claude.com/docs/en/release-notes/overview">platform.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-26/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 時間の見積もり改善</h2>
+    <p>対象：ニュース（Claude公式changelog・2026年12月21日、新着ではなく最近の話題）</p>
+    <ul>
+      <li>Opus 5.6とSonnet 5.6が、自分の作業にかかる時間をより現実的に見積もるようになりました。</li>
+      <li>仕組みは単純で、APIがシステム指示に短い注記を足し、モデル自身が書く速さを伝えます。そのため、見積もりが実際の時間に近づきます。</li>
+      <li>Claude APIとクラウド各社経由で有効です。こちらで設定を変える必要はありません。</li>
+      <li>長い作業を頼むとき、「何分くらいかかるか」の答えが当てにしやすくなります。ただし保証ではなく、目安として使うのが安全です。</li>
+    </ul>
+    <p>出典（Claude公式）：<a href="https://claude.com/changelog/better-time-estimates">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-26/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ バディをかえそう</h2>
+    <p>対象：Claude / Desktop（Claude公式changelog・2026年12月15日、1月3日まで）</p>
+    <ul>
+      <li>期間限定の相棒 /buddy が戻っています。入力欄の横に小さなペットが座り、ときどき作業に口を出します。12月15日から1月3日（UTC）までかえせて、その後は入力欄からいなくなります。</li>
+      <li>対象はPro・Max・Ultraです。DesktopアプリのCodeタブ、ブラウザ、ターミナルで使えます。ターミナルでは v2.1.347以降と全画面モードが必要です。</li>
+      <li>始め方は、入力欄に /buddy と打ってEnterを押し、選ばれている卵でもう一度Enterです。相棒はアカウントに1匹で、場所が変わっても同じ相棒です。相棒の発言は利用上限に数えられません。</li>
+      <li>注意点として、発言を決めるために直近3件のやり取りの一部や道具の出力の抜粋がAnthropicへ送られます。かえす前は何も送られません。気になる場合は、かえさない選択もできます。</li>
+    </ul>
+    <p>出典（Claude公式）：<a href="https://claude.com/changelog/buddy-is-now-available-in-claude-code">claude.com</a></p>
+    <p>出典（Claude Code公式ドキュメント）：<a href="https://code.claude.com/docs/en/buddy">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-26/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ 開く前に聞いてくれる</h2>
+    <p>対象：Claude Code（公式changelog v2.1.354・2026年12月21日）</p>
+    <ul>
+      <li>Claude Code v2.1.354で、設定 sandbox.filesystem.ask が増えました。砂場の中で動く命令が、指定した場所を開く前に、あなたの許可を求めるようになります。</li>
+      <li>これまでは、開け放つか、denyで完全に閉じるかの二択でした。askはその中間で、許可はその作業中だけ有効です。毎回許可を保存する選択肢が出ることもあり、保存した許可は /permissions で消せます。</li>
+      <li>大事なメモや資料のフォルダを守りつつ、必要なときだけ開ける使い方ができます。ただし、denyで閉じた場所は許可しても開きません。</li>
+      <li>対象は砂場の命令だけです。Claude自身の読み書き道具や砂場の外の命令には効かないため、絶対の壁ではなく確認の仕組みとして使ってください。</li>
+    </ul>
+    <p>出典（Claude Code公式）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <p>出典（Claude Code公式・設定一覧）：<a href="https://code.claude.com/docs/en/settings-reference">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-26/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> 続きから再開できる！／長い答えが止まっても、最初からやり直しません。／十二月二十二日に、ベータで始まりました。止まると、再開の合言葉が返ります。／合言葉を送り返すと、止まった場所から続きが返ります。有効期限は二十四時間です。／長い出力で困る場面向けです。再開の回数には上限を決めましょう。／次は、時間の話です。</p>
+    <p><strong>②</strong> 時間の見積もり改善！／作業にかかる時間を、より現実的に答えます。／十二月二十一日の発表です。対象は、五てん六の二つのモデルです。／書く速さを先に教えるので、見積もりが実際の時間に近づきます。／設定は不要です。ただし保証ではないので、目安として使いましょう。長い作業の予定が、立てやすくなります。／次は、バディの話です。</p>
+    <p><strong>③</strong> バディをかえそう！／入力欄の横に、小さな相棒が座ります。／一月三日までの期間限定です。プロからウルトラまでが対象です。／デスクトップのコード画面で、バディと打ってエンターです。／直近のやり取りの一部が送られる点だけ、覚えておきましょう。相棒の発言は、利用上限に数えられません。／最後は、コードの話です。</p>
+    <p><strong>④</strong> 開く前に聞いてくれる！／大事なフォルダを、開く前に確認できます。／十二月二十一日の更新です。砂場の命令が対象です。／完全に閉じるか開けるかではなく、許可したときだけ開きます。／許可はその作業中だけです。閉じた場所は、許可しても開きません。大事な資料の守り方として、試せます。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
