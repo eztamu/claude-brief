@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月28日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月28日（月）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>昨日12月27日に、Claude Code on the webとClaude Coworkの一部が止まる障害があり、今は解消済みです。あわせて、GitHubがAnthropicの鍵の漏れを止める更新も届いています。使い方は、ライブラリへの集約と、キー操作での努力調整です。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-28/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① 障害は解消済み（ニュース）</h3>
+    <p>昨夜、ウェブ版Claude CodeとCoworkの一部が止まりました。今は正常に戻っていますが、その時間に使ったクラウドのファイル確認が案内されています。</p>
+    <h3>② 鍵の漏れを止める（ニュース）</h3>
+    <p>GitHubが、AnthropicのOAuthの鍵3種類を見つけられるようになりました。守りの設定がオンなら、鍵を含む送信をその場で止めます。</p>
+    <h3>③ ライブラリに集約（Claude / Desktopの使い方）</h3>
+    <p>古い会話と成果物（アーティファクト）が「Your library」一か所に集まりました。ウェブとDesktopで、探し物が楽になります。</p>
+    <h3>④ 上下キーで努力調整（Claude Codeの使い方）</h3>
+    <p>Shift＋上下キーで、Claude Codeの考える量（effort）を一段ずつ変えられます。コマンドを打たずに済みます。</p>
+  </div>
+
+  <div class="card">
+    <h2>① 障害は解消済み</h2>
+    <p>対象：ニュース（Claude公式ステータス・2026年12月27日）</p>
+    <ul>
+      <li>12月27日、Claude Code on the webとClaude Coworkの一部セッションが応答しなくなる障害がありました。原因は土台のクラウド提供側の問題で、現在は解消済みです。</li>
+      <li>確認が案内されているのは、12月27日10:40〜11:30 UTC（日本時間19:40〜20:30）に使ったセッション・チャット・プロジェクトのファイルです。</li>
+      <li>その時間帯のクラウドのファイルは、消えたり壊れたりしているかもしれません。おかしければ、新しいセッションで作業を続けてください。</li>
+      <li>古いセッションは、消したりアーカイブしたりしないよう案内されています。</li>
+    </ul>
+    <p>出典（Claude公式ステータス）：<a href="https://status.claude.com/incidents/vvbkfxvwkx5m">status.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-28/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 鍵の漏れを止める</h2>
+    <p>対象：ニュース（GitHub公式changelog・2026年12月26日）</p>
+    <ul>
+      <li>GitHubの秘密スキャン（secret scanning）が、AnthropicのOAuthアクセストークン・リフレッシュトークン・クライアントシークレットの3種類を見つけられるようになりました。</li>
+      <li>押し込みを守る設定（push protection）がオンのリポジトリでは、この3種類を含むコミットが既定で止まります。設定がオフの場所では止まらないため、オンかどうかの確認が必要です。</li>
+      <li>公開リポジトリでは無料です。組織の非公開・内部リポジトリでは、GitHub Secret Protectionが必要です。</li>
+      <li>鍵をうっかり置き場へ送ってしまう事故を、送る前に止められるようになります。</li>
+    </ul>
+    <p>出典（GitHub公式）：<a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/">blog.github.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-28/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ ライブラリに集約</h2>
+    <p>対象：Claude / Desktop（Claude公式changelog・2026年12月14日）</p>
+    <ul>
+      <li>サイドバーの「Artifacts」の行が「Your library」になり、古い会話と成果物（アーティファクト）を一か所から開けるようになりました。</li>
+      <li>使い方は、サイドバーで「Your library」を開くだけです。今までの会話も成果物も、そのまま残っています。</li>
+      <li>対象はFree・Pro・Max・Ultraで、ウェブとClaude Desktopです。</li>
+      <li>Team・Enterpriseとスマホアプリでは、今までの「Artifacts」表示のままです。</li>
+    </ul>
+    <p>出典（Claude公式）：<a href="https://claude.com/changelog/your-library">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-28/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ 上下キーで努力調整</h2>
+    <p>対象：Claude Code（公式changelog v2.1.354・2026年12月21日）</p>
+    <ul>
+      <li>Claude Code v2.1.354から、Shift＋Upで考える量（effort）が一段深く、Shift＋Downで一段軽くなります。今のセッションだけに効きます。</li>
+      <li>Apple Terminalでは、Ctrl+Xのあとに =（上げる）か -（下げる）を押します。</li>
+      <li>クラウド提供経由では最新のモデルだけが対象で、Claude apps gatewayや、テレメトリを切ったClaude APIでは使えません。</li>
+      <li>重い仕事の前に一段上げ、軽い質問では一段下げる、といった使い分けがキー操作だけでできます。</li>
+    </ul>
+    <p>出典（Claude Code公式）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-28/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> 障害は解消済みです！／昨夜、ウェブ版コードとコワークの一部が止まりました。／十二月二十七日、日本時間の夜七時四十分から八時三十分に使った作業を確認してください。／クラウドのファイルが、消えたり壊れたりしているかもしれません。おかしければ新しい作業で続けてください。／古い作業は、消したりしまったりしないでください。原因は、土台のクラウド側の障害でした。今は正常に戻っています。／次は、鍵の話です。</p>
+    <p><strong>②</strong> 鍵の漏れを止めます！／ギットハブが、アンソロピックの鍵を見つけられるようになりました。／十二月二十六日の発表です。対象は三種類のオーオースの鍵です。／押し込みを守る設定がオンなら、鍵を含む送信はその場で止まります。／公開の置き場では無料です。組織の非公開では、専用の守りが必要です。設定がオンか確認しましょう。／次は、探し物の話です。</p>
+    <p><strong>③</strong> ライブラリに集約！／古い会話と成果物を、一つの場所から開けます。／十二月十四日の更新です。無料からウルトラまで、ウェブとデスクトップで使えます。／サイドバーの、ユア・ライブラリを開いてください。今までの会話も成果物も残っています。／チームとエンタープライズ、スマホでは今までの表示です。探し物が楽になる一歩です。／最後は、キー操作の話です。</p>
+    <p><strong>④</strong> 上下キーで努力調整！／シフトと上下キーで、考える量を変えられます。／十二月二十一日の、バージョン二点一三五四からです。今の作業だけに効きます。／上で一段深く、下で一段軽くなります。コマンドを打たずに済みます。／アップルのターミナルでは、コントロールエックスのあと、イコールかハイフンです。重い仕事の前に上げましょう。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
