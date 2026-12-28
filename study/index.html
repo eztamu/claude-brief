@@ -76,6 +76,27 @@
                      border:2px solid #bfdbfe; border-radius:999px; background:#eff6ff;
                      color:#1c2b3a; cursor:pointer; }
   .evalrow button.sel { background:#2563eb; border-color:#2563eb; color:#fff; }
+
+  .emergency { border:4px solid #dc2626; background:#1a0505; color:#fff; padding:0; overflow:hidden;
+               box-shadow:0 0 24px rgba(220,38,38,.55); animation:emPulse 1.6s ease-in-out infinite; }
+  @keyframes emPulse { 0%,100% { box-shadow:0 0 10px rgba(220,38,38,.35);} 50% { box-shadow:0 0 30px rgba(220,38,38,.85);} }
+  .em-stripes { height:16px; background:repeating-linear-gradient(45deg,#facc15 0 18px,#111 18px 36px); }
+  .em-head { display:flex; align-items:center; gap:10px; padding:14px 16px 4px; flex-wrap:wrap; }
+  .em-badge { background:#dc2626; color:#fff; font-weight:900; font-size:20px; padding:4px 14px;
+              border:3px solid #fff; border-radius:6px; letter-spacing:.15em; }
+  .emergency h2 { color:#fde68a; font-size:22px; margin:0; }
+  .em-body { padding:6px 16px 10px; font-size:15px; line-height:1.7; white-space:pre-line; }
+  .em-day { margin:8px 12px; background:#fff; color:#1c2b3a; border-radius:10px; padding:10px 14px; }
+  .em-date { font-weight:900; font-size:17px; color:#b91c1c; border-bottom:2px solid #fecaca; padding-bottom:4px; margin-bottom:6px; }
+  .em-list { margin:0; padding-left:2px; list-style:none; }
+  .em-list li { padding:5px 0; font-size:15px; line-height:1.55; border-bottom:1px dashed #e5e7eb; }
+  .em-list li:last-child { border-bottom:none; }
+  .em-subj { display:inline-block; background:#b91c1c; color:#fff; font-weight:bold; font-size:12px;
+             border-radius:4px; padding:1px 8px; margin-right:8px; vertical-align:1px; }
+  .em-q { color:#6b7280; font-size:13px; margin-left:6px; }
+  .em-note { padding:8px 16px 4px; font-size:13.5px; line-height:1.7; color:#fecaca; white-space:pre-line; }
+  .em-link { padding:6px 16px 14px; }
+  .em-link a { color:#fde68a; font-weight:bold; font-size:16px; }
   footer { color:#7c8da0; font-size:13px; text-align:center; margin-top:18px; line-height:1.7; }
 </style>
 </head>
@@ -86,12 +107,16 @@
     <div class="meta">12/27（日）　Lv.25・197コイン　／　実績は 2026-12-24 19:10 時点（毎日19時に更新）</div>
   </header>
 
-  <section style="border:2px solid #f59e0b;background:#fffbeb">
-    <h2>進研ゼミ停止中：代替教材が使えます（12/28）</h2>
-    <div class="sub" style="white-space:pre-line">ベネッセのサービス停止中、ログイン不要の特設ページで数学・英語・理科・社会の講義動画と演習問題の一部が公開されています（国語はなし）。
-今日は英語から進めよう。やった日付と単元をメモしておくと、復旧後に続きと照合できます。
-※代替教材は学習記録が保存されず、模試パックの実績には数えられません。特設ページへは下の公式案内から入ってください。</div>
-    <div style="margin-top:8px"><a href="https://faq.benesse.co.jp/info_and_news/show/1857?site_domain=kou" style="color:#2563eb;font-weight:bold">ベネッセ公式案内（特設ページへの入口）</a></div>
+  <section class="emergency">
+    <div class="em-stripes"></div>
+    <div class="em-head"><span class="em-badge">特別警報</span><h2>臨時カリキュラム発令（12/28〜12/31）</h2></div>
+    <div class="em-body">進研ゼミ停止中につき、代替教材（特設ページ）で年内はこの通りに進めること。
+英語が最遅（模試パック差25件）なので英語を毎日2単元、数学2単元＋化学基礎／歴史総合を1単元。講義動画を見てから演習問題まで終わらせること。</div>
+    <div class="em-day"><div class="em-date">12/28（月）今日</div><ul class="em-list"><li><span class="em-subj">英語</span>関係代名詞<span class="em-q">演習6問</span></li><li><span class="em-subj">英語</span>関係代名詞の使い分け<span class="em-q">演習6問</span></li><li><span class="em-subj">数学Ⅰ</span>三角比の定義（鋭角における三角比）<span class="em-q">演習6問</span></li><li><span class="em-subj">数学Ⅰ</span>三角比の拡張<span class="em-q">演習4問</span></li><li><span class="em-subj">化学基礎</span>酸と塩基の定義と価数<span class="em-q">演習9問</span></li></ul></div><div class="em-day"><div class="em-date">12/29（火）</div><ul class="em-list"><li><span class="em-subj">英語</span>関係代名詞what<span class="em-q">演習6問</span></li><li><span class="em-subj">英語</span>前置詞＋関係代名詞<span class="em-q">演習6問</span></li><li><span class="em-subj">数学Ⅰ</span>正弦定理<span class="em-q">演習4問</span></li><li><span class="em-subj">数学Ⅰ</span>余弦定理<span class="em-q">演習3問</span></li><li><span class="em-subj">歴史総合</span>帝国主義政策と日中戦争<span class="em-q">演習6問</span></li></ul></div><div class="em-day"><div class="em-date">12/30（水）</div><ul class="em-list"><li><span class="em-subj">英語</span>仮定法過去<span class="em-q">演習6問</span></li><li><span class="em-subj">英語</span>仮定法過去完了<span class="em-q">演習6問</span></li><li><span class="em-subj">数学Ⅰ</span>三角比　確認テスト<span class="em-q">演習のみ5問</span></li><li><span class="em-subj">数学Ⅰ</span>データの分析：代表値・四分位数<span class="em-q">演習5問＋6問</span></li><li><span class="em-subj">化学基礎</span>水素イオン濃度とpH<span class="em-q">演習9問</span></li></ul></div><div class="em-day"><div class="em-date">12/31（木）年内最終日</div><ul class="em-list"><li><span class="em-subj">英語</span>比較級<span class="em-q">演習6問</span></li><li><span class="em-subj">英語</span>最上級<span class="em-q">演習6問</span></li><li><span class="em-subj">数学Ⅰ</span>三角比の図形への応用　確認テスト<span class="em-q">演習のみ5問</span></li><li><span class="em-subj">化学基礎</span>中和滴定<span class="em-q">演習5問</span></li><li><span class="em-subj">化学基礎</span>酸化数<span class="em-q">演習9問</span></li></ul></div>
+    <div class="em-note">※代替教材は学習記録が保存されず、模試パックの実績（40/90）には数えられません。終わった単元は日付と一緒にメモしておくこと（復旧後に照合します）。
+※特設ページへは必ず下の公式案内から入ること。ID・パスワードの入力は不要です。</div>
+    <div class="em-link"><a href="https://faq.benesse.co.jp/info_and_news/show/1857?site_domain=kou">▶ ベネッセ公式案内（特設ページへの入口）</a></div>
+    <div class="em-stripes"></div>
   </section>
 
   <section>
