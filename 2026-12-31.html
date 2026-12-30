@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2026年12月31日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2026年12月31日（木）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>昨日12月30日、Opus 5.6のデータ保持30日に企業客から反発が出ていると報じられました。あわせて、Desktopに別の端末チェックも見つかったという解析が出ています。使い方は、貼り付け記号の改善と、記憶も点検できるコマンドです。なお、①②の反発と解析は二次出典です。</p>
+  </div>
+
+  <img class="toc" src="assets/2026-12-31/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① 保持30日に反発（ニュース）</h3>
+    <p>Opus 5.6では、企業向けでも入力と出力が30日残る場合があります。個人向けプランは変わりません。「残さない」と約束していた企業から反発が出ています。</p>
+    <h3>② 別の検査も見つかった（ニュース）</h3>
+    <p>Desktopには、止まっていた自社製チェックと、外注先Siftのスクリプトもあったと解析されています。最新版では自社製の跡が消え、Siftは残っているそうです。</p>
+    <h3>③ 貼り付け記号が直る（Claude / Desktopの使い方）</h3>
+    <p>12月29日のDesktop更新で、Excelなどから貼るときにμのような記号が正しく残りやすくなりました。単位は念のため確認してください。下書き消失も直っています。</p>
+    <h3>④ 記憶も点検できる（Claude Codeの使い方）</h3>
+    <p>/doctor prompt-auditが、保存された記憶の中のルールも点検するようになりました。文章を悪くする指示が混ざっていないか、今日試せます。</p>
+  </div>
+
+  <div class="card">
+    <h2>① 保持30日に反発</h2>
+    <p>対象：ニュース（二次出典・2026年12月29〜30日報道。保持の仕組み自体はClaude公式changelog・12月21日、22日更新）</p>
+    <ul>
+      <li>Opus 5.6のデータ保持について、企業客から苦情が出ていると12月29日に報じられ、12月30日にも続報が出ました。自社の客に「保存しない」と約束していた会社が困る、という内容です。</li>
+      <li>公式説明では、Free・Pro・Max・Ultraの個人向けプランは変わりません。Claude Codeでの個人利用も同じです。</li>
+      <li>自分で申し込む企業向け（セルフサーブ）では、Opus 5.6のデータは30日保存されてから削除されます。例外もあります。条件を満たす企業は、データを残さない形（ZDR）も使えます。</li>
+      <li>理由は、1回ずつは無害に見える攻撃が、複数のやり取りに分かれている場合を見つけるためと説明されています。</li>
+    </ul>
+    <p>出典（Claude公式）：<a href="https://claude.com/changelog/claude-opus-5-6-data-retention">claude.com</a></p>
+    <p>出典（二次出典・The Decoder）：<a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/">the-decoder.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-31/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 別の検査も見つかった</h2>
+    <p>対象：ニュース（二次出典・2026年12月30日の外部解析。この2件についてのAnthropic公式説明は確認できていません）</p>
+    <ul>
+      <li>端末チェックの続報です。Desktopには、Anthropic自社製の「Glistening Summit」と、外注先Siftのスクリプトもあったと、12月30日の外部解析で報じられました。</li>
+      <li>自社製のほうは、アプリ同梱版では止まっていて、ブラウザや端末の23項目を読める作りだったそうです。最新版20.10192.1では跡が見つからなかったという報告もあります。</li>
+      <li>Siftのほうは最新版にも残り、試しに動かすと77項目を送ろうとしたそうです。マイク・カメラ・キー入力を読む部分は見つからなかったとのことです。</li>
+      <li>Siftは、Anthropicが公表している外注先一覧に名前があります。ただし、この2件についての公式説明は確認できていないため、断定は避けてください。</li>
+    </ul>
+    <p>出典（二次出典）：<a href="https://snazzysolutions.com/blog/news/claude-device-fingerprinting">snazzysolutions.com</a></p>
+    <p>出典（二次出典）：<a href="https://onehuman.io/news/claude-desktop-hidden-device-check-december-2026">onehuman.io</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-31/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ 貼り付け記号が直る</h2>
+    <p>対象：Claude / Desktop（Claude公式Desktop changelog・2026年12月29日、版20.10192）</p>
+    <ul>
+      <li>12月29日のDesktop更新（20.10192）で、Word・Excel・PowerPointやウェブページから貼り付けるとき、μのような記号が正しく残る場合が増えました。</li>
+      <li>ただし全部ではありません。公式も「25μgが25mgに変わるような場合があるので、単位と量を確認して」と注意しています。</li>
+      <li>あわせて、Windowsで未送信の下書きや設定が起動のたびに消える問題や、タスクで前後のメッセージが消える問題も直っています。</li>
+      <li>Excelの表を貼ることが多い人は、更新したうえで、貼った直後に単位と記号だけ目で確かめるのがおすすめです。</li>
+    </ul>
+    <p>出典（Claude公式）：<a href="https://claude.com/docs/cowork/claude-desktop-changelog">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-31/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ 記憶も点検できる</h2>
+    <p>対象：Claude Code（公式changelog v2.1.354・2026年12月21日）</p>
+    <ul>
+      <li>Claude Code v2.1.354から、/doctor prompt-auditが、自動メモリに保存された記憶も点検するようになりました。</li>
+      <li>見つけるのは、文章を良くするつもりで悪くしているルールです。公式の例は「文法を犠牲にしろ」のような指示です。</li>
+      <li>使い方は、Claude Codeで /doctor prompt-audit と打つだけです。指示ファイルだけでなく、覚えさせたルールまで見てくれます。</li>
+      <li>返信文や記事の文体が最近おかしいと感じたら、まずこの点検を試すのがおすすめです。</li>
+    </ul>
+    <p>出典（Claude Code公式）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2026-12-31/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> 保持三十日に反発！／オーパス五点六のデータ保持に、企業客から反発が出ています。／十二月二十九日から三十日の報道です。個人向けプランは変わりません。／企業向けでは、入力と出力が三十日残る場合があります。／理由は、分かれた攻撃を見つけるためです。条件を満たす企業は、残さない形も使えます。／次は、別の検査の話です。</p>
+    <p><strong>②</strong> 別の検査も見つかった！／デスクトップに、別の端末チェックもあったと解析されています。／十二月三十日の外部解析です。自社製は止まっていました。／最新版では、自社製の跡が消えたという報告もあります。／外注先シフトは残り、七十七項目を送ろうとしたそうです。公式説明は未確認です。／次は、貼り付けの話です。</p>
+    <p><strong>③</strong> 貼り付け記号が直る！／エクセルなどから貼るとき、記号が正しく残りやすくなりました。／十二月二十九日のデスクトップ更新です。ミューなどが対象です。／ただし全部ではありません。単位と量は確認しましょう。／下書きが消える問題も直っています。更新して、貼った直後に確かめるのがおすすめです。／最後は、記憶の点検です。</p>
+    <p><strong>④</strong> 記憶も点検できる！／ドクター・プロンプト・オーディットが、保存された記憶も点検します。／十二月二十一日の、バージョン二点一三五四からです。／文章を悪くするルールを見つけてくれます。／使い方は、入力するだけです。文体がおかしいと感じたら、まず試しましょう。／今日のClaude情報でした。今年もありがとうございました。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
