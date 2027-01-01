@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日のClaude情報 2027年1月2日</title>
+<style>
+  body { margin:0; background:#f7f1e6; color:#2b2620; font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.75; }
+  .wrap { max-width:760px; margin:0 auto; padding:20px 14px 48px; }
+  h1 { font-size:26px; margin:8px 0 2px; }
+  .date { color:#8a7a5f; font-size:15px; margin-bottom:14px; }
+  .intro, .card, .scripts { background:#fff; border-radius:14px; padding:18px; margin:14px 0; box-shadow:0 1px 4px rgba(90,70,30,.08); }
+  .intro p { margin:6px 0; }
+  img.toc { width:100%; border-radius:14px; display:block; }
+  h2 { font-size:20px; margin:4px 0 10px; }
+  h3 { font-size:17px; margin:16px 0 6px; }
+  ul { margin:6px 0 6px 1.1em; padding:0; }
+  li { margin:4px 0; }
+  video { width:100%; border-radius:10px; background:#000; margin-top:10px; }
+  a { color:#0b5cad; }
+  .scripts p { font-size:14px; margin:8px 0; }
+  .back { font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>今日のClaude情報</h1>
+  <div class="date">2027年1月2日（土）</div>
+
+  <div class="intro">
+    <p>おはようございます。今日のClaude情報です。4本立てです。</p>
+    <p>昨日1月1日、Anthropicが公式に、会話の題名などを外注先Siftへ誤って送っていたと認めました。昨日の続報です。あわせてDesktopでは、計算結果が大きく違う不具合の修正が出ています。使い方は、個人の指示を守る確認と、古い暗号の期限です。</p>
+  </div>
+
+  <img class="toc" src="assets/2027-01-02/infographic.png" alt="今日の目次">
+
+  <div class="card">
+    <h2>概要</h2>
+    <h3>① 公式が認めた題名共有（ニュース）</h3>
+    <p>Anthropicが公式に、題名などをSiftへ誤って送っていたと認めました。ウェブとDesktopは2024年6月から2026年12月まで、全プランが対象です。本文は送られていません。タブの再読み込みとDesktopの再起動をお願いしています。</p>
+    <h3>② 計算結果に注意（ニュース）</h3>
+    <p>Desktopの更新で、numpyを使った計算がエラーなしに大きく違う結果になる不具合の多くが直りました。ただし全部ではないため、過去の結果も別の方法で確かめるよう案内されています。</p>
+    <h3>③ 個人の指示を守る確認（Claude / Desktopの使い方）</h3>
+    <p>DesktopのCodeタブで、フォルダの指示を保存したときに個人の指示まで置き換わる問題が直りました。大半が消える保存の前には、確認が出るようになりました。</p>
+    <h3>④ 古い暗号は1月4日まで（Claude Codeの使い方）</h3>
+    <p>ウェブ版Claude Codeのクラウド作業から、古い暗号だけのサーバーへは、1月4日以降つながりません。心当たりがあれば、それまでにサーバー側を更新してください。</p>
+  </div>
+
+  <div class="card">
+    <h2>① 公式が認めた題名共有</h2>
+    <p>対象：ニュース（Anthropic公式ヘルプ・2027年1月1日更新。昨日の続報）</p>
+    <ul>
+      <li>Anthropicは公式に、会話・プロジェクト・成果物の題名を、不正検知の外注先Siftへ意図せず送っていたと認めました。「送るべきではなかった」と書いています。</li>
+      <li>ウェブ版とDesktopは全プランで2024年6月から2026年12月までが対象です。ウェブ版Codeは2026年1〜5月、Desktop内のCodeは2026年1〜12月、Duetは2026年9〜12月です。</li>
+      <li>一部の場合はページの住所も送られ、スマホで位置情報の許可があった場合は位置も集められた可能性があります。本文は送られていません。APIやターミナルのClaude Codeは対象外です。</li>
+      <li>対応として、スマホアプリは1.260709以降へ更新し、開いているタブを再読み込みして、Desktopを再起動するよう案内されています。Sift側のデータは削除中です。</li>
+      <li>あわせて技術責任者が謝罪し、プライバシーの原則公開、外注先の総点検、不要な収集の見直し、担当と基盤の増強を約束したと報じられています（二次出典）。</li>
+    </ul>
+    <p>出典（Anthropic公式）：<a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">support.claude.com</a></p>
+    <p>出典（二次出典・BusinessToday）：<a href="https://www.businesstoday.in/technology/story/anthropic-promises-privacy-reset-in-2027-what-claudes-engineering-head-rahul-patil-has-admitted-576730-2027-01-01">businesstoday.in</a></p>
+    <video controls preload="metadata" playsinline src="assets/2027-01-02/v1-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>② 計算結果に注意</h2>
+    <p>対象：ニュース（Claude Desktop公式changelog・2026年12月31日、20.12914.0）</p>
+    <ul>
+      <li>Desktopでnumpyを使った作業では、列が重なる回帰計算が、エラーなしに大きく違う結果になる場合がありました。Macで多く起きていました。</li>
+      <li>12月31日の更新20.12914.0で、多くの場合が直りました。ただし、まだ起きる場合が残ると公式に書かれています。</li>
+      <li>そのため、こうした計算結果は過去のものも含め、別の方法で確かめるよう案内されています。数値を引用する前に再計算がおすすめです。</li>
+      <li>同じ更新では、停止を押したときのメッセージ消失や、OneDriveなどクラウド上のファイル消失も多くが直っています。</li>
+    </ul>
+    <p>出典（Claude Desktop公式）：<a href="https://claude.com/docs/cowork/changelog#v20-12914-0">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2027-01-02/v2-news.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>③ 個人の指示を守る確認</h2>
+    <p>対象：Claude Desktop（公式changelog・2026年12月31日、20.12914.0）</p>
+    <ul>
+      <li>DesktopのCodeタブでは、フォルダの指示を保存したつもりが、全プロジェクト共通の個人の指示まで置き換えてしまう場合がありました。</li>
+      <li>12月31日の更新で、その置き換えが直りました。誤って入力していた場合でも、個人の指示は守られます。</li>
+      <li>さらに、保存によって個人の指示の大半が消えるときは、保存の前に確認が出るようになりました。</li>
+      <li>指示を書き換える前に、フォルダ用か個人用かを見分ける習慣と合わせると、うっかり消す事故を防げます。</li>
+    </ul>
+    <p>出典（Claude Desktop公式）：<a href="https://claude.com/docs/cowork/changelog#v20-12914-0">claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2027-01-02/v3-desktop.mp4"></video>
+  </div>
+
+  <div class="card">
+    <h2>④ 古い暗号は1月4日まで</h2>
+    <p>対象：Claude Code（公式changelog・2026年12月18日、v2.1.353）</p>
+    <ul>
+      <li>ウェブ版Claude Codeのクラウド作業から、DSAや元のDiffie-Hellmanだけに対応した古いサーバーへの接続は、2027年1月4日以降に終わります。</li>
+      <li>対象は、そうした古い暗号だけのサーバーです。普通のサーバーには影響しません。</li>
+      <li>心当たりのあるサーバーへクラウド作業からつないでいる場合は、1月4日までにサーバー側を更新してください。</li>
+      <li>つながらなくなってから慌てないよう、年明けの作業前に接続先を一度確認しておくのがおすすめです。</li>
+    </ul>
+    <p>出典（Claude Code公式）：<a href="https://code.claude.com/docs/en/changelog">code.claude.com</a></p>
+    <video controls preload="metadata" playsinline src="assets/2027-01-02/v4-code.mp4"></video>
+  </div>
+
+  <div class="scripts">
+    <h2>ナレーション原稿（全文）</h2>
+    <p><strong>①</strong> 公式が認めた題名共有！アンソロピックが、題名を外注先へ誤って送っていたと認めました。／一月一日の公式説明です。対象は二千二十四年六月からです。／本文は送られていません。位置が集められた場合もあります。／タブを読み直して、デスクトップを再起動しましょう。／次は、計算結果の話です。</p>
+    <p><strong>②</strong> 計算結果に注意！計算が、エラーなしに大きく違う場合がありました。／十二月三十一日の更新で、多くが直りました。／まだ残る場合があるので、過去の結果も確かめましょう。／数値を出す前に、別の方法で再計算がおすすめです。／次は、個人の指示です。</p>
+    <p><strong>③</strong> 個人の指示を守る確認！フォルダの指示を保存すると、個人の指示まで消える場合がありました。／十二月三十一日の更新で、その置き換えが直りました。／大半が消える保存の前には、確認が出るようになりました。／保存の前に、フォルダ用か個人用か確かめましょう。／最後は、古い暗号です。</p>
+    <p><strong>④</strong> 古い暗号は一月四日まで！古い暗号だけのサーバーへは、つながらなくなります。／対象は、ウェブ版コードのクラウド作業からの接続です。／心当たりがあれば、一月四日までに更新しましょう。／普通のサーバーには、影響しません。／今日のClaude情報でした。</p>
+  </div>
+
+  <p class="back"><a href="index.html">← 一覧へ戻る</a></p>
+</div>
+</body>
+</html>
